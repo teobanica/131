@@ -1,0 +1,1091 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[pdfusetitle,colorlinks=true,linkcolor=black,citecolor=magenta,urlcolor=black]{hyperref}
+\urlstyle{same}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{question}[thm]{Question}
+\newtheorem{introthm}{Theorem}
+\renewcommand{\theintrothm}{\Alph{introthm}}
+\setlength{\parskip}{1pt}\setlength{\emergencystretch}{2em}
+\raggedbottom
+\setcounter{tocdepth}{1}
+\title{Sound and light in a hydrogen condensate}
+\author{Claude 5.6 and Teo 2.2}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+The condensate of hydrogen atoms was discovered by looking at its optical spectrum, where the shift of the line is proportional to the density. We ask how much this spectrum knows about sound, for a condensate in a long trap, at zero temperature, in the approximation of Thomas and Fermi. If the trap is harmonic in the transverse directions, then the mean shift gives exactly the mean value of the square of the speed of sound along the axis. Sound goes from one end of the cloud to the other in the time of one full oscillation of a single atom, whose energy is the chemical potential, and the spectrum determines this time. It does not determine the trap. Among the traps with the same spectrum the symmetric ones have the highest first sound, and the sum of the inverse squares of the frequencies measures the asymmetry, but there is no trap with the highest second sound. The spectrum and its first derivative with respect to a force along the axis determine the trap, and so all the sounds, while the spectra for infinitely many different forces may not be enough. When a sound is excited the spectrum changes, and in a long harmonic trap we compute which sounds are heard by each moment of the spectrum. The mean shift hears only one of them. In every known trap we find, for each sound, a measurement which hears only this sound. We also study the hidden part of the spectrum, the kinetic energy near the ends of the cloud, the magnetic trap and the thermal sounds, and we discuss the experiment at MIT.
+\end{abstract}
+\begingroup
+\color{magenta}\hypersetup{linkcolor=magenta}
+\setlength{\parskip}{0pt}
+\renewcommand{\addvspace}[1]{}
+\tableofcontents
+\endgroup
+
+\section*{Introduction}
+\phantomsection\addcontentsline{toc}{section}{Introduction}
+
+How much can light tell us about sound? Hydrogen is a good place to ask this question. It was the first gas proposed for a Bose-Einstein condensate of atoms~\cite{SN}, and its condensate was obtained at MIT in 1998 by Fried and collaborators~\cite{Fr}, 3 years after rubidium and sodium. It is a very long cigar, with a length of 5 millimeters and a diameter of 15 micrometers, and the authors did not take a picture of it. They looked at its optical spectrum. An atom can absorb 2 photons and pass from the state 1S to the state 2S, and if there are other atoms around, then the frequency of this transition is a bit smaller, by a quantity proportional to the density~\cite{K1}. So the spectrum says how many atoms live at each density. It does not say where they are.
+
+Sound in condensates was first observed in sodium~\cite{An}, by taking pictures. In hydrogen we did not find any measurement of sound, but some things are known. The shape of the spectrum was computed by Killian~\cite{Ki}, and its mean value by Oktel, Killian, Kleppner and Levitov~\cite{Ok}. The speed of sound in a long cigar was found by Zaremba~\cite{Za}, by Kavoulakis and Pethick~\cite{KP}, and by Stringari~\cite{St}. Gardiner and Bradley~\cite{GA} computed the sounds of the condensate of~\cite{Fr} along its axis, in order to understand the size of the shift. We did not find theorems which relate the 2 subjects, the spectrum and the sound, and this is what we do here.
+
+Let us describe the model. The atoms have mass $m$, and they are in a trap with potential
+\[
+ V=\frac{m\omega^2\rho^2}2+U(z) ,
+\]
+where $\rho$ is the distance to the axis, and where $U$ varies slowly. At zero temperature, with chemical potential $\mu$, the density is $n=(\mu-V)/g$ inside the cloud, where $g$ is proportional to the scattering length. The shift of an atom is $D=\kappa n$, with another constant $\kappa$. The spectrum is the density $f(D)$ of the number of atoms with shift $D$, so its integral is the number $N$ of the atoms, and we assume that the constants $m,\omega,g,\kappa$ are known. In practice one often knows only the shape of the spectrum, that is $f$ up to a change of the 2 units, and we will see what remains true in this case. Let $\bar D$ be the mean shift. Long waves move along the axis with a speed $c(z)$ which depends on the point.
+
+Here is our first result. The first formula has no hypothesis on $U$, which can have several wells.
+
+\begin{introthm}\label{A}
+The mean value of $c^2$ over the atoms is determined by the mean shift, by the formula
+\[
+ \langle c^2\rangle=\frac34\cdot\frac{g\bar D}{m\kappa} .
+\]
+If $U$ is convex, then the largest speed $c_0$ satisfies $\langle c^2\rangle\leq c_0^2\leq\frac43\langle c^2\rangle$, and these bounds are optimal.
+\end{introthm}
+
+The mean shift is a robust quantity. It does not change when the line is broadened by a symmetric law which has a mean value, and it depends very little on the small shifts, which are hidden by the gas around the condensate.
+
+The second result is about time. Consider one atom of energy $\mu$, which moves alone on the axis, as in classical mechanics, without seeing the others.
+
+\begin{introthm}\label{B}
+Assume that $U$ has a single well. Sound goes from one end of the cloud to the other in the time $T$ of one full oscillation of an atom of energy $\mu$ on the axis, and the spectrum determines $T$. If the well is quadratic at the bottom, then the shape of the spectrum determines the quotient of $T$ and of the period of the small oscillations of an atom there.
+\end{introthm}
+
+So sound has exactly half of the speed of the atom, at each point. For a harmonic trap $T=2\pi/\omega_z$ does not depend on the number of atoms, and this case is known~\cite{KP,Me}. For hydrogen in the trap of~\cite{Fr} this gives $T=98$ milliseconds, and we will see that the kinetic energy near the ends of the cloud makes this time shorter, by about 10 percent.
+
+But the spectrum does not determine $U$, and it does not determine the frequencies $\omega_1<\omega_2<\ldots$ of the sounds along the axis. What is missing is the asymmetry of the trap. The next result says that the asymmetry makes the first sound lower. Let $w(t)$ be the length of the interval $\{U<t\}$, which is determined by the spectrum.
+
+\begin{introthm}\label{S}
+Among all the single wells with a given spectrum, the symmetric ones have the largest frequency $\omega_1$ and the smallest sum of the numbers $\omega_k^{-2}$, and they are the only ones with these properties. For $k\geq2$ there is no single well with the largest $\omega_k$. For all these wells we have
+\[
+ \omega_1^2\leq\frac{12\int_0^\mu(\mu-t)\,w(t)\,dt}{m\int_0^\mu w(t)^3\,dt} ,
+\]
+with equality only for the harmonic potentials.
+\end{introthm}
+
+We also find an exact formula for the difference between the 2 sums, for a given well and for the symmetric one. If the potential is analytic, then the spectrum and the frequency $\omega_1$, for all the smaller numbers of atoms, determine it up to a reflection. The other possibility is to push the atoms.
+
+\begin{introthm}\label{F}
+The spectrum, together with its first derivative with respect to a constant force along the axis, determines $U$ inside the cloud, up to a translation. So it determines all the frequencies of the sounds along the axis. But there are $2$ different single wells, which do not differ by a translation or by a reflection, with the same spectra for infinitely many forces.
+\end{introthm}
+
+So the force should be small. Finally, we can excite a sound, and look at the spectrum while the cloud oscillates. Let $M_j$ be the mean value of $D^j$. We say that a quantity hears a sound if it changes at the first order in the amplitude.
+
+\begin{introthm}\label{D}
+In a long harmonic trap the sounds have the frequencies $\omega_k=\frac12\sqrt{k(k+3)}\,\omega_z$ with $k=1,2,3,\ldots$, and the moment $M_j$ hears exactly the sounds $k=2,4,\ldots,2j$. For each even $k$ there is a polynomial of degree $k/2$ in $D$ whose mean value hears exactly the sound $k$.
+\end{introthm}
+
+The frequencies are known~\cite{St}. In particular the mean shift hears only the sound $k=2$, where the cloud becomes longer and shorter. The odd sounds are silent for uniform light, and they are heard if the light is stronger at one end. For the harmonic traps which are not long there is a similar result, where only the change of the density in the center matters. And in every known long trap, harmonic or not, each sound can be heard separately, with uniform light and with a light which is stronger at one end. The next picture shows the condensate, with a very wrong scale, the 2 beams of light, and the spectrum for a harmonic trap. The dark atoms in the center have the largest shifts.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth,font=\small]
+\begin{scope}[shift={(0,0)}]
+\foreach \a/\b/\c in {3.2/.62/12,2.86/.555/22,2.48/.48/32,2.02/.39/45,1.43/.277/60,.8/.155/80} \fill[magenta!\c] (0,0) ellipse (\a cm and \b cm);
+\draw[blue,thick,->] (-4.7,0)--(-3.5,0); \draw[blue,thick,->] (4.7,0)--(3.5,0);
+\node[blue] at (-4.2,.35) {243 nm}; \node[blue] at (4.2,.35) {243 nm};
+\draw[->] (0,-.95)--(1.2,-.95) node[right] {$z$};
+\end{scope}
+\begin{scope}[shift={(6.3,-1.1)},x=3cm,y=4.6cm]
+\fill[magenta!12] (0,0) plot[smooth] coordinates {(0,0) (.1,.095) (.2,.179)}--(.2,0)--cycle;
+\fill[magenta!22] (.2,0)--plot[smooth] coordinates {(.2,.179) (.3,.251) (.4,.31)}--(.4,0)--cycle;
+\fill[magenta!32] (.4,0)--plot[smooth] coordinates {(.4,.31) (.5,.354) (.6,.379)}--(.6,0)--cycle;
+\fill[magenta!45] (.6,0)--plot[smooth] coordinates {(.6,.379) (.7,.383) (.8,.358)}--(.8,0)--cycle;
+\fill[magenta!70] (.8,0)--plot[smooth] coordinates {(.8,.358) (.87,.314) (.93,.246) (.97,.168) (.99,.099) (1,0)}--cycle;
+\draw[magenta,very thick] plot[smooth] coordinates {(0,0) (.1,.095) (.2,.179) (.3,.251) (.4,.31) (.5,.354) (.6,.379) (.7,.383) (.8,.358) (.87,.314) (.93,.246) (.97,.168) (.99,.099) (1,0)};
+\draw[->] (0,0)--(1.2,0) node[right] {$D$}; \draw[->] (0,0)--(0,.5) node[right] {atoms};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+Each of these results has relatives. For a harmonic trap $\bar D$ is $\frac47$ of the largest shift, and this was used for the spectra of sodium~\cite{StB} and of helium~\cite{Rg}, so in this case our first formula follows from~\cite{KP}. A period determines only the width of a potential, as explained by Landau and Lifshitz~\cite{LL}, and the potentials with the same width are studied in~\cite{As}. This ambiguity appeared for superfluid helium in~\cite{BC}. The comparison with the symmetric trap comes from a theorem of Beesack and Schwarz about vibrating strings~\cite{BS}, and the smallest frequencies of the strings with the same distribution of the mass are studied in~\cite{WZ}. The idea of finding a potential from 2 functions is in the method of Rydberg, Klein and Rees for molecules~\cite{Kl,Re,Ry}, where the rotation of the molecule plays the role of our force. In signal theory there is a similar method~\cite{AB}, and the spectra with different lights are similar to X-ray pictures with weights~\cite{Ku}. The polynomial sounds of harmonic traps are in~\cite{Ca,FG,S0}, and in~\cite{Pe} for long cigars, and the first of the integrals which appear in Theorem~\ref{D} is computed in~\cite{GA}, for a different purpose.
+
+This paper is part of a project on ultracold matter across the periodic table. The speed of sound in a condensate of the same type, with pictures instead of a spectrum, was the subject of~\cite{CL}, about sodium.
+
+The paper is organized as follows. Section 1 contains the model, and in Section 2 we study the mean speed of sound. Section 3 is about the time of sound, and Section 4 about the traps with the same spectrum. In Section 5 we use a force, or different lights, and in Section 6 we excite the sounds. Section 7 is about the normal gas, the ends of the cloud, the magnetic trap and the heat, and Section 8 contains a discussion of the experiments, the list of the programs, and some questions.
+
+{\em Acknowledgments.} We would like to thank GPT for the question about the speed of sound and the spectrum, which was the beginning of this paper, and for a very useful report. In particular the theorem about the symmetric traps and the formula for their asymmetry, the role of the density in the center for the moments, the polynomials which hear only one sound, the use of 3 different lights, and the bounds with a known number of atoms are due to him.
+
+\section{Hydrogen in a long trap}
+
+When the electrons of 2 hydrogen atoms have parallel spins, the atoms do not form a molecule. Such a gas does not become liquid or solid at any temperature, at low pressure, and this is why it was proposed for condensation~\cite{SN}. The force between the atoms is very weak. The scattering length, computed from first principles, is $a_{11}=0.0648$ nanometers, which is about 80 times smaller than for rubidium. Since the atoms are light, the temperature of condensation is high, about 50 microkelvins in~\cite{Fr}. The price is that the atoms do not collide enough for an efficient cooling, and that they are lost when their spins turn over.
+
+We use the constant $g=4\pi\hbar^2a_{11}/m$. In the approximation of Thomas and Fermi, where the cloud is large and the kinetic energy of the ground state is neglected, the density of the condensate is given by
+\[
+ gn=\mu-V ,
+\]
+on the set $\{V<\mu\}$, and $n=0$ elsewhere. A light which is weak, and uniform along the cloud, excites the transition 1S-2S. An atom in the state 2S feels the other atoms with another scattering length $a_{12}$, and this changes the frequency of the line. We use the formula from~\cite{Ki,K1}, where the shift of an atom at a point with density $n$ is towards the red, with the absolute value
+\[
+ D=\kappa n ,\qquad\kappa=\frac{2\hbar\,|a_{12}-a_{11}|}m .
+\]
+Here $D$ is in Hz, and it is the shift for the sum of the frequencies of the 2 photons. So the detuning of the laser is $\frac D2$. The value of $a_{12}$ is not known precisely. The measurement in~\cite{K1} gives $a_{12}=-1.4\pm0.3$ nanometers, and the computation in~\cite{JDD} gives $-2.3$ nanometers. There is also a theoretical discussion of the formula itself, see~\cite{PSt}. We keep $\kappa$ as a parameter.
+
+Now let us look at sound. The equations of a condensate at zero temperature are those of a perfect fluid, for the waves which are long compared with the healing length. If we write $gn=\mu-V+u$, with $u$ small, then~\cite{S0}
+\[
+ \frac{\partial^2u}{\partial t^2}=\frac1m\,\nabla\cdot\big((\mu-V)\nabla u\big) .
+\]
+The trap is long when $U$ changes very little on distances comparable with the diameter of the cloud. In this case the waves which are much longer than the diameter depend only on $z$ and on the time. The following result is due to Kavoulakis and Pethick~\cite{KP}, see also~\cite{St,Za}. We state it for a general trap in the transverse directions, $V=W(x,y)+U(z)$.
+
+\begin{thm}\label{KP}
+Let $S(z)$ be the area of the slice of the cloud at $z$, and let $\bar n(z)$ be the mean value of $n$ on this slice. The long waves satisfy the equation
+\[
+ S\,\frac{\partial^2u}{\partial t^2}=\frac1m\cdot\frac\partial{\partial z}\left(gS\bar n\,\frac{\partial u}{\partial z}\right) ,
+\]
+and so they have the local speed $c(z)$ with $mc^2=g\bar n$. For the harmonic trap $W=\frac12m\omega^2\rho^2$ we have $mc^2=\frac12(\mu-U)$.
+\end{thm}
+
+\begin{proof}
+We integrate the equation for $u(z,t)$ over the slice at $z$. The terms with derivatives in the directions $x,y$ give a flow through the boundary of the slice, and this is $0$, because $\mu-V=0$ there. For the other term, the function $\mu-V=gn$ vanishes at the boundary, so we can take the derivative with respect to $z$ outside the integral, and we obtain the equation in the statement. For the harmonic trap the values of $gn$ on the slice are uniformly distributed between $0$ and $\mu-U(z)$, since the area is proportional to $\rho^2$. So their mean value is $\frac12(\mu-U)$.
+\end{proof}
+
+From now on the transverse trap is harmonic, unless otherwise specified. We always assume that $U$ is continuous, that its minimum is $0$, and that $\{U<\mu\}$ is bounded. When we speak about a single well we mean that $U$ decreases until a point, and then it increases, and that outside this point it has 2 continuous derivatives, with $U'\neq0$, also at the ends of the cloud. The sounds $u(z)\cos\omega_kt$ are given by the equation
+\[
+ -\big((\mu-U)^2u'\big)'=2m\omega_k^2\,(\mu-U)\,u .
+\]
+There is one solution $u_k$ with $k$ zeros for each $k=0,1,2,\ldots$, where $\omega_0=0$ corresponds to a constant function. For $k\geq1$ we call it the sound number $k$. These functions are orthogonal for the weight $\mu-U$, which is proportional to the area of the slice.
+
+Here are the numbers for the condensate of~\cite{Fr}. The first 4 of them, and the scattering lengths, are data, and the others are computed in \texttt{scales.py}. The speeds are those in the center.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|l|l||l|l|}
+\hline
+frequency $\omega/2\pi$&3900 Hz&local speed $(gn/m)^{1/2}$&12.5 cm/s\\\hline
+frequency $\omega_z/2\pi$&10.2 Hz&axial speed $c$&8.8 cm/s\\\hline
+largest density&$4.8\cdot10^{15}$ cm$^{-3}$&time of sound $T$&98 ms\\\hline
+largest shift, at least&1.8 MHz&condensed atoms&$1.1\cdot10^9$\\\hline
+length&5.5 mm&chemical potential $\mu/k_B$&1.9 $\mu$K\\\hline
+diameter&14 $\mu$m&$\mu/\hbar\omega$&10\\\hline
+healing length&0.36 $\mu$m&gas parameter $(na_{11}^3)^{1/2}$&$4\cdot10^{-5}$\\\hline
+\end{tabular}
+\end{center}
+
+There is a problem of calibration here. The line of the condensate was seen until 0.9 MHz for the laser, and this means $D=1.8$ MHz. The density in the table was computed in~\cite{Fr} from such a line by assuming that an atom of the condensate has the same shift as an atom of a normal gas, and this is $2\kappa n$ instead of $\kappa n$. With our formula the density would be twice larger, and the speeds in the table would be larger by a factor $\sqrt2$. We come back to this in Section 7. In our approximation the time $T$ and the frequencies of the sounds do not depend on the density.
+
+The gas parameter is extremely small, so the theory of a dilute gas should be very precise here. The approximation of Thomas and Fermi is good for most of the atoms, because $\mu$ is 10 times larger than $\hbar\omega$. It is not good near the ends of the cloud, where the density is small, and in Section 7 we will see that $T$ is in fact shorter by about 10 percent. The next picture shows the potential on the axis, with the cloud below the level $\mu$, and the speeds of sound and of a classical atom of energy $\mu$, at the same point.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth,font=\small,x=2.4cm,y=2.5cm]
+\fill[magenta!15] plot[smooth,domain=-1:1,samples=41] (\x,{\x*\x})--cycle;
+\draw[->] (-1.5,0)--(1.6,0) node[right] {$z$}; \draw[->] (0,0)--(0,1.45);
+\draw[magenta,very thick] plot[smooth,domain=-1.15:1.15,samples=41] (\x,{\x*\x}); \node[magenta] at (1.3,1.3) {$U$};
+\draw[blue] (-1.35,1)--(1.35,1) node[right] {$\mu$};
+\draw[brown,<->] (.2,.06)--(.2,.98); \node[brown,right] at (.2,.6) {$2mc^2$};
+\begin{scope}[shift={(2.25,.25)}]
+\draw[blue,very thick,->] (0,.6)--(1.6,.6); \node[right] at (1.65,.6) {atom, $v$}; \fill[blue] (0,.6) circle (2pt);
+\draw[magenta,very thick,->] (0,.2)--(.8,.2); \node[right] at (1.65,.2) {sound, $c=v/2$}; \fill[magenta] (0,.2) circle (2pt);
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+\section{The mean speed of sound}
+
+We compute the spectrum. Let $a(z)=\kappa(\mu-U(z))/g$ be the shift on the axis, at the point $z$ of the cloud, and let $D_0$ be the largest shift. Since $mc^2=\frac12(\mu-U)$, we have
+\[
+ c^2=\frac g{2m\kappa}\,a .
+\]
+So the speed of sound at $z$ is measured by the shift on the axis at $z$. The spectrum mixes the atoms on the axis with the atoms far from it, but in a simple way.
+
+\begin{lem}\label{slice}
+In the slice at $z$ the number of atoms is proportional to $a(z)^2$, and the law of $D$ has the density $2D/a(z)^2$ on the interval $[0,a(z)]$. The density of the spectrum of the whole cloud is
+\[
+ f(D)=C\,D\,\big|\{z:a(z)>D\}\big| ,\qquad C=\frac{2\pi g}{m\omega^2\kappa^2} ,
+\]
+where the total integral of $f$ is the number $N$ of the atoms.
+\end{lem}
+
+\begin{proof}
+The area of the part of the slice where $D$ is in an interval of length $dD$ inside $[0,a(z)]$ is $2\pi g\,dD/m\omega^2\kappa$, and there are $D/\kappa$ atoms on each unit of volume. This gives $C\,D\,dD\,dz$ atoms, and everything follows by integrating over $D$ or over $z$.
+\end{proof}
+
+This is the line shape of~\cite{Ki}. Of course, one needs the number of atoms and the constant $C$. If $U(z)$ is replaced by $U(z/b)$, then $f$ is multiplied by $b$, and its shape does not change. For a harmonic trap $f$ is proportional to $D(1-D/D_0)^{1/2}$, as in the picture from the introduction. Now consider the moments $M_j=\frac1N\int D^jf(D)\,dD$, so that $M_1=\bar D$. We write $\langle\,\rangle$ for the mean value over the atoms.
+
+\begin{thm}\label{mean}
+For every potential $U$ and every $j\geq1$ we have
+\[
+ \langle c^{2j}\rangle=\frac{j+2}2\left(\frac g{2m\kappa}\right)^jM_j .
+\]
+In particular $\langle c^2\rangle=\frac34\cdot\frac{g\bar D}{m\kappa}$. So the spectrum determines the law of $c$, when each atom is counted once.
+\end{thm}
+
+\begin{proof}
+By Lemma~\ref{slice}, the mean value of $D^j$ in the slice at $z$ is
+\[
+ \int_0^{a}D^j\,\frac{2D}{a^2}\,dD=\frac2{j+2}\,a^j ,
+\]
+with $a=a(z)$. Now we take the mean value over the slices, with the number of atoms as a weight. Since $c^2$ is the same for all the atoms of a slice, this gives $M_j=\frac2{j+2}\langle a^j\rangle$, and we use $a=2m\kappa c^2/g$. The law of a bounded quantity is determined by its moments.
+\end{proof}
+
+The law of $c$ can be written directly too. By Lemma~\ref{slice} the function $f(D)/D$ is proportional to the length of $\{a>D\}$, so the law of $a=2m\kappa c^2/g$ over the atoms has the density $-\frac1{2N}a^2(f(a)/a)'$.
+
+There is no approximation in the passage from the mean shift to the mean value of $c^2$, except for those in the model. With $D$ in Hz the constant is
+\[
+ \langle c^2\rangle=\frac34\cdot\frac{2\pi\hbar}m\cdot\frac{a_{11}}{|a_{12}-a_{11}|}\,\bar D ,
+\]
+and for hydrogen with $D_0=1.8$ MHz and $a_{12}=-1.4$ nanometers, in a harmonic trap, we have $\bar D=\frac47D_0$, and we get $\langle c^2\rangle^{1/2}=11.6$ cm/s. If the shift is $2\kappa n$, as in~\cite{Fr}, then this becomes 8.2 cm/s, and with $a_{12}=-2.3$ nanometers instead of $-1.4$ the speeds are multiplied by $0.79$. So the constant $\kappa$ is the weak point.
+
+What about the speed in the center? We have $c_0^2=gD_0/2m\kappa$, but the end of a spectrum is difficult to see. The moments give a sequence of better and better estimates for $D_0$, with the correct sign of the error.
+
+\begin{thm}\label{center}
+Put $M_0=1$. For every potential $U$ the numbers
+\[
+ r_j=\frac{j+3}{j+2}\cdot\frac{M_{j+1}}{M_j} ,\qquad j=0,1,2,\ldots
+\]
+are increasing, and they converge to $D_0$. If $U$ is convex, then $r_j\leq D_0\leq\frac{j+4}{j+3}\,r_j$ for all $j$. In particular $\frac32\bar D\leq D_0\leq2\bar D$, that is
+\[
+ \frac34\cdot\frac{g\bar D}{m\kappa}\leq c_0^2\leq\frac{g\bar D}{m\kappa} ,
+\]
+and all these constants are optimal. For $U$ proportional to $|z|^q$ we have $c_0^2=\frac{3q+1}{4q}\cdot\frac{g\bar D}{m\kappa}$.
+\end{thm}
+
+\begin{proof}
+By the previous proof $r_j=\langle a^{j+1}\rangle/\langle a^j\rangle$. These quotients increase, by the Cauchy-Schwarz inequality, and they converge to the maximum of $a$, which is $D_0$. This gives the lower bounds, which are attained in the limit of a box. Now let $U$ be convex. Then the length $w(t)$ of the interval $\{U<t\}$ is a concave function of $t$, so $w(t)/t$ decreases. By Lemma~\ref{slice}, the quotient $M_{j+1}/D_0M_j$ is the mean value of $y$ for a density proportional to $y^{j+1}w(\mu(1-y))$ on $[0,1]$, and this is $y^{j+1}(1-y)$ multiplied by an increasing function of $y$. So it is at least the mean value for the density $y^{j+1}(1-y)$, which is $\frac{j+2}{j+4}$, and we get $r_j\geq\frac{j+3}{j+4}D_0$, with equality for $U=|z|$. For $j=0$ we have $r_0=\frac32\bar D$, and $c_0^2=gD_0/2m\kappa$. For the last formula, $w(t)$ is proportional to $t^{1/q}$, and
+\[
+ \frac{\bar D}{D_0}=\frac{B(3,1+\frac1q)}{B(2,1+\frac1q)}=\frac{2q}{3q+1} ,
+\]
+where $B$ is the beta function, so $c_0^2$ has the value in the statement.
+\end{proof}
+
+For a harmonic trap $r_j=\frac{2j+6}{2j+7}D_0$, so already $r_0$ and $r_1$ are $0.857D_0$ and $0.889D_0$. The next picture shows the constant $\frac{3q+1}{4q}$, between the 2 optimal bounds. Among the convex traps the uncertainty on $c_0$ is only about 7 percent on each side, and with the second moment, that is with $r_1$, it becomes 6 percent.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth,font=\small,x=1cm,y=11cm]
+\fill[magenta!10] (1,.75) rectangle (10,1);
+\draw[->] (1,.7)--(10.6,.7) node[right] {$q$}; \draw[->] (1,.7)--(1,1.05);
+\foreach \x in {1,2,4,6,8,10} \draw (\x,.705)--(\x,.695) node[below] {$\x$};
+\draw[blue] (1,1)--(10,1); \draw[blue] (1,.75)--(10,.75); \node[left] at (1,1) {$1$}; \node[left] at (1,.75) {$\frac34$};
+\draw[magenta,very thick] plot[smooth] coordinates {(1,1) (1.25,.95) (1.5,.917) (2,.875) (2.5,.85) (3,.833) (4,.8125) (5,.8) (6,.792) (8,.781) (10,.775)};
+\fill[magenta] (2,.875) circle (2.2pt); \node[right] at (2.1,.888) {harmonic, $\frac78$}; \fill[magenta] (1,1) circle (2.2pt);
+\node at (7.2,.93) {$c_0^2\,\big/\,\frac{g\bar D}{m\kappa}$ for $U=|z|^q$};
+\end{tikzpicture}
+\end{center}
+
+We end this section with the traps which are not harmonic in the transverse directions. The bounds for $c_0$ are not true for them. For $V=\rho^8+z^2$, in suitable units, we have $c_0^2=\frac{11}{10}\cdot\frac{g\bar D}{m\kappa}$. The mean speed is not exactly determined, but the uncertainty is small again.
+
+\begin{thm}\label{transverse}
+Consider a trap $V=W(x,y)+U(z)$ with $W$ convex. Then
+\[
+ \frac23\cdot\frac{g\bar D}{m\kappa}\leq\langle c^2\rangle\leq\frac{g\bar D}{m\kappa} ,
+\]
+where the second inequality holds for all $W$, and both constants are optimal. For $W$ proportional to $\rho^p$ the constant is $\frac{p+1}{p+2}$.
+\end{thm}
+
+\begin{proof}
+In each slice $c^2=g\bar n/m$, and the mean shift over the atoms of the slice is $\kappa$ times $\overline{n^2}/\bar n$, where the bar is the mean value over the surface. So the quotient for one slice is $\bar n^2/\overline{n^2}$. It is at most $1$, with equality for a box. If $W$ is convex, then $n$ is a concave function on a convex set in the plane, and by an inequality of Berwald~\cite{Be} the numbers $\binom{p+2}2^{1/p}\big(\overline{n^p}\big)^{1/p}$ decrease with $p$. For $p=1,2$ this is $6\,\overline{n^2}\leq9\,\bar n^2$, with equality for a cone. For $W=\rho^p$ the value of the quotient is an elementary integral. Finally we take the mean value over the slices.
+\end{proof}
+
+\section{The time of sound}
+
+A classical atom of energy $\mu$ on the axis has the speed $v$ with $\frac12mv^2=\mu-U$. By Theorem~\ref{KP} this is exactly $2c$, at every point. There is an old theorem in the same spirit. In a canal the long waves have the speed which a heavy body acquires by falling from half of the depth. It was found by Lagrange, see~\cite{Cr}. For our sound the body has to fall from a quarter of the depth, if the depth is measured by $\mu-U$.
+
+\begin{thm}\label{time}
+Let $U$ have a single well. Sound goes from one end of the cloud to the other in the time
+\[
+ T=\int\frac{dz}{c(z)}=(2m)^{1/2}\int_0^\mu\frac{dw(t)}{(\mu-t)^{1/2}} ,
+\]
+where $w(t)$ is the length of $\{U<t\}$, and this is the period of an atom of energy $\mu$ on the axis. It is determined by the spectrum. Assume that $U$ is close to $\frac12m\omega_b^2z^2$ at the bottom of the well, with $\omega_b>0$, let $h(y)=f(D_0y)/y$, and let $A$ be the limit of $h(y)/(1-y)^{1/2}$ when $y\to1$. Then
+\[
+ \frac{\omega_bT}{2\pi}=\frac2{\pi A}\int_0^1\frac{-h'(y)}{\sqrt y}\,dy ,
+\]
+and the number at right depends only on the shape of the spectrum.
+\end{thm}
+
+\begin{proof}
+The time for the atom to go from one end to the other is $\int dz/v=\frac12\int dz/c$, and its period is twice this time. With $dz/c=(2m)^{1/2}dz/(\mu-U)^{1/2}$, and by using the values $t$ of $U$ as a variable on the 2 sides of the well, we get the integral with $dw$. By Lemma~\ref{slice}, $h(y)$ is proportional to $w(\mu(1-y))$. So
+\[
+ T=\Big(\frac{2m}\mu\Big)^{1/2}\int_0^1\frac{-h'(y)}{K\sqrt y}\,dy
+\]
+if $h(y)=Kw(\mu(1-y))$. At the bottom of the well $w(t)$ is close to $2(2t/m\omega_b^2)^{1/2}$, so $A=2K(2\mu/m\omega_b^2)^{1/2}$. We eliminate $K$, and we get the last formula.
+\end{proof}
+
+The last formula does not contain $\kappa$, so it does not need the scattering length $a_{12}$. The shape of the spectrum cannot give $T$ itself, because of the dilations $U(z/b)$, which multiply $T$ by $b$. For a harmonic trap the number is $1$. In this case the pulse of sound which starts at the end $-Z$ is at the point $-Z\cos(\frac12\omega_zt)$ at the time $t$, see~\cite{KP}, and the atom which starts together with it is at $-Z\cos(\omega_zt)$. Here are the 2 trajectories.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth,font=\small,x=7cm,y=1.25cm]
+\fill[magenta!8] (0,-1) rectangle (1,1);
+\draw[->] (0,-1.25)--(1.12,-1.25) node[right] {$t$}; \draw[->] (0,-1.25)--(0,1.4) node[left] {$z$};
+\draw (.5,-1.22)--(.5,-1.28) node[below] {$T/2$}; \draw (1,-1.22)--(1,-1.28) node[below] {$T$};
+\node[left] at (0,1) {$Z$}; \node[left] at (0,-1) {$-Z$};
+\draw[blue,thick] plot[domain=0:1,samples=61] (\x,{-cos(360*\x)}); \draw[magenta,very thick] plot[domain=0:1,samples=61] (\x,{-cos(180*\x)});
+\node[blue] at (.33,.95) {atom}; \node[magenta] at (.45,-.55) {sound};
+\end{tikzpicture}
+\end{center}
+
+The coincidence with the period is special for this gas. For $\mu$ proportional to $n^\gamma$ the same computation gives $mc^2=\frac\gamma{\gamma+1}(\mu-U)$, as in~\cite{Cp} for Fermi gases, and the time becomes $\frac12(2+\frac2\gamma)^{1/2}T$. This is equal to $T$ only for $\gamma=1$.
+
+The spectrum determines the function $w$, and nothing more about $U$. So all the potentials with the same $w$ on $[0,\mu]$ have the same spectrum, also for the smaller numbers of atoms, and the same time $T$. Let $z_-(t)<z_+(t)$ be the ends of $\{U<t\}$, and let
+\[
+ w=z_+-z_- ,\qquad s=z_++z_- .
+\]
+The function $s$ is arbitrary, up to the condition that $z_+$ increases and $z_-$ decreases. Here are 3 potentials with the same spectrum, in units with $m=\mu=1$. The width is $w=2\sqrt{2t}\,(1-\frac t4+\frac{t^2}{10})$, with $s=0$ in blue, $s=\frac t2$ in brown, and $s=\frac{13}{20}t^{3/2}$ in magenta. At right we have the common spectrum. For these traps the number in Theorem~\ref{time} is $\frac{13}{16}$.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth,font=\small]
+\begin{scope}[x=2.1cm,y=2.6cm]
+\draw[->] (-1.45,0)--(1.8,0) node[right] {$z$}; \draw[->] (0,0)--(0,1.2) node[above] {$U/\mu$}; \draw (.03,1)--(-.03,1);
+\node[left] at (0,1.05) {$1$};
+\draw[blue,thick] plot[smooth] coordinates {(-1.202,1) (-1.099,.81) (-.997,.64) (-.892,.49) (-.783,.36) (-.667,.25) (-.545,.16) (-.415,.09) (-.28,.04) (-.141,.01) (0,0) (.141,.01) (.28,.04) (.415,.09) (.545,.16) (.667,.25) (.783,.36) (.892,.49) (.997,.64) (1.099,.81) (1.202,1)};
+\draw[brown,thick] plot[smooth] coordinates {(-.952,1) (-.897,.81) (-.837,.64) (-.77,.49) (-.693,.36) (-.605,.25) (-.505,.16) (-.393,.09) (-.27,.04) (-.139,.01) (0,0) (.144,.01) (.29,.04) (.438,.09) (.585,.16) (.73,.25) (.873,.36) (1.014,.49) (1.157,.64) (1.301,.81) (1.452,1)};
+\draw[magenta,very thick] plot[smooth] coordinates {(-.877,1) (-.862,.81) (-.83,.64) (-.781,.49) (-.713,.36) (-.627,.25) (-.524,.16) (-.406,.09) (-.277,.04) (-.141,.01) (0,0) (.141,.01) (.283,.04) (.424,.09) (.565,.16) (.708,.25) (.853,.36) (1.004,.49) (1.163,.64) (1.335,.81) (1.527,1)};
+\end{scope}
+\begin{scope}[shift={(6.3,0)},x=4.3cm,y=2.4cm]
+\draw[->] (0,0)--(1.15,0) node[right] {$D/D_0$}; \draw[->] (0,0)--(0,1.25) node[above] {atoms}; \draw (1,.02)--(1,-.02) node[below] {$1$};
+\draw[magenta,very thick] plot[smooth] coordinates {(0,0) (.05,.118) (.1,.23) (.15,.336) (.2,.437) (.25,.532) (.3,.62) (.35,.702) (.4,.776) (.45,.843) (.5,.9) (.55,.947) (.6,.983) (.65,1.006) (.7,1.013) (.75,1.001) (.8,.965) (.85,.898) (.9,.786) (.925,.703) (.95,.593) (.975,.433) (.99,.28) (1,0)};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+Their sounds are different. The program \texttt{period.py} computes the frequencies by finite elements, and here are the values of $\omega_kT/\pi$. The last line is $\sqrt{k(k+3)}$, for a harmonic trap.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|l|c|c|c|c|c|c|c|c|}
+\hline
+$k$&$1$&$2$&$3$&$4$&$5$&$6$&$7$&$8$\\\hline
+$s=0$&$1.888$&$3.122$&$4.232$&$5.289$&$6.324$&$7.348$&$8.367$&$9.381$\\\hline
+$s=\frac t2$&$1.836$&$3.021$&$4.120$&$5.188$&$6.239$&$7.278$&$8.307$&$9.330$\\\hline
+$s=\frac{13}{20}t^{3/2}$&$1.789$&$2.862$&$3.904$&$4.933$&$5.955$&$6.972$&$7.987$&$9.000$\\\hline
+harmonic&$2.000$&$3.162$&$4.243$&$5.292$&$6.325$&$7.348$&$8.367$&$9.381$\\\hline
+\end{tabular}
+\end{center}
+
+The low sounds feel the asymmetry of the trap. For the high sounds there is a general rule, which says that they know only $T$, up to small errors.
+
+\begin{thm}\label{high}
+Let $U$ be a single well, with $2$ continuous derivatives at all the points of the cloud. When $k\to\infty$ we have $\omega_k^2=\frac{\pi^2}{T^2}\,k(k+3)+O(1)$, and so $\frac{\omega_kT}\pi=k+\frac32+O(\frac1k)$.
+\end{thm}
+
+\begin{proof}
+We use the time $\tau=\int dz/c$ as a variable, for $0<\tau<T$. The equation of sound becomes $(q\dot u)^{\textstyle\cdot}+\omega_k^2qu=0$, with $q=(\mu-U)^{3/2}$, since the area is proportional to $\mu-U$, and $c$ to its square root. For $v=q^{1/2}u$ we get $-\ddot v+Qv=\omega_k^2v$, with the potential
+\[
+ Q=\frac{(q^{1/2})^{\textstyle\cdot\cdot}}{q^{1/2}}=\frac3{8m}\left(\frac{U'^2}{4(\mu-U)}-U''\right) .
+\]
+At a distance $\delta$ from an end of the cloud we have $\mu-U=|U'|\delta+O(\delta^2)$, and the time to the end satisfies $\tau^2=8m\delta/|U'|+O(\delta^2)$. So $Q=\frac3{4\tau^2}+O(1)$ there. For the harmonic trap with the same time $T$ the potential is
+\[
+ Q_*=\frac{\pi^2}{T^2}\left(\frac34\cot^2\frac{\pi\tau}T-\frac32\right) ,
+\]
+with the eigenvalues $\frac{\pi^2}{T^2}k(k+3)$, for $k=0,1,2,\ldots$, and it has the same behavior at the 2 ends. So $Q-Q_*$ is bounded, and by the variational principle the eigenvalues with the same number differ by at most the supremum of $|Q-Q_*|$.
+\end{proof}
+
+The next picture shows the differences $\omega_kT/\pi-(k+\frac32)$, with a dashed line for the harmonic trap. The magenta trap has an end which is almost a wall, and this is why it needs higher values of $k$. Of course, for a real cloud all this is true only for the waves which are longer than the diameter of the cloud.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth,font=\small,x=1.15cm,y=4cm]
+\draw[->] (.4,0)--(8.7,0) node[right] {$k$}; \draw[->] (.4,-.8)--(.4,.12);
+\foreach \x in {1,2,3,4,5,6,7,8} \draw (\x,.015)--(\x,-.015) node[above=3pt] {$\x$};
+\foreach \y in {-.6,-.4,-.2} \draw (.36,\y)--(.44,\y) node[left=4pt] {$\y$};
+\draw[dashed] (1,-.5)--(2,-.338)--(3,-.257)--(4,-.208)--(5,-.175)--(6,-.152)--(7,-.133)--(8,-.119);
+\draw[blue,thick] (1,-.612)--(2,-.378)--(3,-.268)--(4,-.211)--(5,-.176)--(6,-.152)--(7,-.133)--(8,-.119);
+\draw[brown,thick] (1,-.664)--(2,-.479)--(3,-.38)--(4,-.312)--(5,-.261)--(6,-.222)--(7,-.193)--(8,-.17);
+\draw[magenta,very thick] (1,-.711)--(2,-.638)--(3,-.596)--(4,-.567)--(5,-.545)--(6,-.528)--(7,-.513)--(8,-.5);
+\foreach \x/\y in {1/-.612,2/-.378,3/-.268,4/-.211,5/-.176,6/-.152,7/-.133,8/-.119} \fill[blue] (\x,\y) circle (1.6pt);
+\foreach \x/\y in {1/-.664,2/-.479,3/-.38,4/-.312,5/-.261,6/-.222,7/-.193,8/-.17} \fill[brown] (\x,\y) circle (1.6pt);
+\foreach \x/\y in {1/-.711,2/-.638,3/-.596,4/-.567,5/-.545,6/-.528,7/-.513,8/-.5} \fill[magenta] (\x,\y) circle (1.8pt);
+\end{tikzpicture}
+\end{center}
+
+\section{Traps with the same spectrum}
+
+The 3 traps in the previous section have the same spectrum, and the symmetric one has the largest frequencies. In order to understand this, we write the equation of sound as the equation of a vibrating string. Let $y=\int(\mu-U)dz$, starting from the left end of the cloud, so that $0<y<M$, with $M=\int(\mu-U)dz$ over the whole cloud. For a sound $u$ with frequency $\omega_k$ and $k\geq1$, the function $q=\frac1{2m}(\mu-U)^2u'$, which is proportional to the flow of atoms, satisfies
+\[
+ -\frac{d^2q}{dy^2}=\omega_k^2\,Bq ,\qquad B=\frac{2m}{(\mu-U)^3} ,\qquad q(0)=q(M)=0 .
+\]
+Indeed, the equation of sound says that $-dq/dy=\omega_k^2u$, and by taking one more derivative with respect to $y$ we get the result. Conversely, $u$ is obtained from $q$ by the first formula. So the flow of atoms moves as a string of length $M$ with fixed ends, whose density $B$ is large near the ends. The part of the cloud where $U<t$ corresponds to an interval $I_t$ of the string, with length
+\[
+ l(t)=\int_0^t(\mu-r)\,dw(r) .
+\]
+This depends only on the spectrum. So the traps with the same spectrum give strings with the same length and with the same distribution of the mass, but with a different order of the points. For a symmetric trap the light part is in the middle. The next picture shows $\mu-U$ as a function of $y$ for our 3 traps.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth,font=\small,x=5cm,y=2.3cm]
+\draw[->] (0,0)--(1.85,0) node[right] {$y$}; \draw[->] (0,0)--(0,1.2) node[left] {$\mu-U$}; \draw (1.684,.03)--(1.684,-.03) node[below] {$M$};
+\draw[dashed] (.842,0)--(.842,1.08);
+\draw[blue,thick] plot[smooth] coordinates {(0,0) (.003,.1) (.009,.18) (.022,.28) (.048,.4) (.088,.52) (.147,.64) (.228,.75) (.339,.85) (.482,.93) (.644,.98) (.842,1) (1.039,.98) (1.201,.93) (1.345,.85) (1.456,.75) (1.537,.64) (1.596,.52) (1.636,.4) (1.661,.28) (1.675,.18) (1.681,.1) (1.684,0)};
+\draw[brown,thick] plot[smooth] coordinates {(0,0) (.001,.1) (.005,.18) (.012,.28) (.028,.4) (.054,.52) (.096,.64) (.157,.75) (.249,.85) (.374,.93) (.524,.98) (.717,1) (.919,.98) (1.093,.93) (1.254,.85) (1.386,.75) (1.486,.64) (1.562,.52) (1.616,.4) (1.652,.28) (1.671,.18) (1.68,.1) (1.684,0)};
+\draw[magenta,very thick] plot[smooth] coordinates {(0,0) (.001,.18) (.005,.28) (.015,.4) (.035,.52) (.072,.64) (.132,.75) (.226,.85) (.358,.93) (.515,.98) (.712,1) (.91,.98) (1.077,.93) (1.232,.85) (1.361,.75) (1.462,.64) (1.543,.52) (1.602,.4) (1.644,.28) (1.667,.18) (1.679,.1) (1.684,0)};
+\end{tikzpicture}
+\end{center}
+
+A string where the light part is in the middle has a higher first sound. This is the principle of Beesack and Schwarz~\cite{BS}, and here is the result for our strings.
+
+\begin{thm}\label{sym}
+Let $U$ be a single well, and let $U_*$ be the symmetric well with the same function $w$. Then the first frequencies satisfy $\omega_1\leq\omega_{1*}$, with equality if and only if $U$ is symmetric with respect to a point, inside the cloud.
+\end{thm}
+
+\begin{proof}
+We have $\frac{d}{dt}\,2m(\mu-t)^{-3}=6m(\mu-t)^{-4}$, and so
+\[
+ B(y)=\frac{2m}{\mu^3}+\int_0^\mu\frac{6m}{(\mu-t)^4}\,1_{y\notin I_t}\,dt .
+\]
+Let $B_*$ and $q_*>0$ be the density and the first solution for $U_*$. The function $q_*$ is symmetric with respect to the middle of the string, and it is strictly concave, because $q_*''=-\omega_{1*}^2B_*q_*<0$. So among the intervals of a given length, the integral of $q_*^2$ is maximal exactly for the one in the middle. It follows that $\int Bq_*^2\geq\int B_*q_*^2$, and by the variational principle
+\[
+ \omega_1^2\leq\frac{\int q_*'^2}{\int Bq_*^2}\leq\frac{\int q_*'^2}{\int B_*q_*^2}=\omega_{1*}^2 .
+\]
+Near an end $B$ is of order $\delta^{-3/2}$, where $\delta$ is the distance to the end, and $q^2\leq\delta\int q'^2$ if $q=0$ at the end, so all these integrals are finite. In the case of equality all the intervals $I_t$ have the same center, so $\mu-U$ is a symmetric function of $y$, and then it is a symmetric function of $z$, since $dz=dy/(\mu-U)$.
+\end{proof}
+
+Here is another bound for $\omega_1$. It is weaker, but completely explicit.
+
+\begin{thm}\label{lowest}
+For a single well we have
+\[
+ \omega_1^2\leq\frac{12\int_0^\mu(\mu-t)\,w(t)\,dt}{m\int_0^\mu w(t)^3\,dt} ,
+\]
+with equality if and only if $U$ is harmonic inside the cloud.
+\end{thm}
+
+\begin{proof}
+By the variational principle $\omega_1^2$ is the minimum of $\int(\mu-U)^2u'^2/2m\int(\mu-U)u^2$ over the functions $u$ with $\int(\mu-U)u=0$. We use $u=z-\bar z$, where $\bar z$ is the mean value of $z$ for the weight $\mu-U$. Since $\int_{\{U<t\}}dz=w(t)$, we have
+\[
+ \int(\mu-U)^2dz=\int_0^\mu2(\mu-t)\,w(t)\,dt .
+\]
+In the same way, by integrating first over the interval $\{U<t\}$, whose center is $\frac12s(t)$,
+\[
+ \int(\mu-U)(z-\bar z)^2dz=\int_0^\mu\Big(\frac{w^3}{12}+w\Big(\frac s2-\bar z\Big)^2\Big)dt\geq\int_0^\mu\frac{w^3}{12}\,dt ,
+\]
+and this gives the inequality. In the case of equality $u=z-\bar z$ is a solution of the equation of sound, that is $2(\mu-U)U'=2m\omega_1^2(\mu-U)(z-\bar z)$. So $U'=m\omega_1^2(z-\bar z)$, and $U$ is harmonic. Conversely, for a harmonic $U$ we have $s$ constant, and $u=z-\bar z$ is the oscillation of the whole cloud, with $\omega_1=\omega_z$.
+\end{proof}
+
+In particular the lowest sound is not determined by the spectrum. If a trap has the spectrum of a harmonic trap, but $s$ is not constant, then its frequency $\omega_1$ is strictly smaller than $\omega_z$. So this frequency can be used for recognizing the harmonic trap.
+
+For our 3 traps the bound is $\omega_1T/\pi\leq1.892$, and the 3 values are $1.888$, $1.836$ and $1.789$. In terms of $D$ the integrals are $\int f(D)\,dD$ and $\int(f(D)/D)^3dD$, up to constants. In a measured spectrum the second one is delicate, because a small constant background makes it infinite at $D=0$. The bound is quite sharp for the powers too, as we can see in the following table, computed in \texttt{lowest.py}.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+$U=|z|^q$, with $q=$&$\frac32$&$2$&$3$&$4$&$6$\\\hline
+$\omega_1T/\pi$&$2.194$&$2$&$1.736$&$1.575$&$1.395$\\\hline
+bound&$2.210$&$2$&$1.753$&$1.613$&$1.459$\\\hline
+\end{tabular}
+\end{center}
+
+In Theorem~\ref{sym} only the first frequency appears. There is an exact formula with all the frequencies, where the symmetric trap is again the extreme case.
+
+\begin{thm}\label{sum}
+Let $U$ and $U_*$ be as in Theorem~\ref{sym}, with the frequencies $\omega_k$ and $\omega_{k*}$. Then
+\[
+ \sum_{k=1}^\infty\frac1{\omega_k^2}-\sum_{k=1}^\infty\frac1{\omega_{k*}^2}=\frac{6m}M\int_0^\mu\frac{l(t)\,d(t)^2}{(\mu-t)^4}\,dt ,
+\]
+where $d(t)$ is the distance between the center of $I_t$ and the middle of the string. In terms of $s$ we have $d(t)=\frac12\big|\int_t^\mu(\mu-r)\,ds(r)\big|$.
+\end{thm}
+
+\begin{proof}
+We consider the functions on $[0,M]$ with value $0$ at the 2 ends, with the scalar product $\langle q,v\rangle=\int q'v'$. The operator $K$ with $\langle Kq,v\rangle=\int Bqv$ has the eigenvalues $\omega_k^{-2}$. The value of a function at the point $y$ is a linear form, and the square of its norm is $y(M-y)/M$. So the sum of the numbers $\omega_k^{-2}$ is the trace of $K$, which is
+\[
+ \int_0^M\frac{y(M-y)}M\,B(y)\,dy .
+\]
+This is finite, because $B$ is of order $\delta^{-3/2}$ near the ends. We use the formula for $B$ in the proof of Theorem~\ref{sym}. If an interval of length $l$ has its center at distance $d$ from the middle, then the integral of $y(M-y)=\frac{M^2}4-(y-\frac M2)^2$ over it is $\frac{M^2l}4-\frac{l^3}{12}-ld^2$. So it is smaller by $ld^2$ than for the interval in the middle, and this gives the formula. Finally, the parts of the string at the left and at the right of $I_t$ have the lengths $-\int_t^\mu(\mu-r)dz_-(r)$ and $\int_t^\mu(\mu-r)dz_+(r)$, and $d(t)$ is half of the difference between them, up to a sign.
+\end{proof}
+
+For the harmonic trap we have $\omega_k^{-2}=\frac4{k(k+3)}\omega_z^{-2}$, and the sum is $\frac{22}9\omega_z^{-2}$. For our 3 traps the sums are $1.702$, $1.779$ and $1.908$, and the differences agree with the formula, see \texttt{symmetric.py}. So if we know the spectrum and the frequencies, then we have a number which measures the asymmetry of the trap, and which is $0$ only for the symmetric ones.
+
+We can also compare 2 asymmetric traps. If $s'\geq0$ then the centers of the intervals $I_t$ are at the left of the middle, and when $s'$ becomes larger they move further.
+
+\begin{thm}\label{order}
+Let $U$ and $\widetilde U$ be single wells with the same function $w$, and with $s'\geq\widetilde s\,'\geq0$ on $(0,\mu)$. Then the first frequencies satisfy $\omega_1\leq\widetilde\omega_1$, with equality if and only if $U$ and $\widetilde U$ differ by a translation, inside the cloud.
+\end{thm}
+
+\begin{proof}
+Let $\widetilde B$ and $\widetilde q>0$ be the density and the first solution for $\widetilde U$. Let $y<\frac M2$. If an interval with its center at the left of the middle contains $M-y$, then it contains $y$ too. So $\widetilde B(y)\leq\widetilde B(M-y)$. The function $p(y)=\widetilde q(M-y)-\widetilde q(y)$ is $0$ for $y=0$ and for $y=\frac M2$, and between these points
+\[
+ -p''(y)=\widetilde\omega_1^2\Big(\widetilde B(y)\,p(y)+\big(\widetilde B(M-y)-\widetilde B(y)\big)\widetilde q(M-y)\Big)\geq\widetilde\omega_1^2\,\widetilde B(y)\,p(y) .
+\]
+Let $p_-$ be the negative part of $p$ on $[0,\frac M2]$, extended by $0$. By multiplying with $p_-$ and integrating we get $\int p_-'^2\leq\widetilde\omega_1^2\int\widetilde Bp_-^2$. If $p_-$ is not $0$, then it is a first solution, by the variational principle, and this is impossible because it vanishes on an interval. So $\widetilde q(M-y)\geq\widetilde q(y)$ for $y<\frac M2$. Since $\widetilde q$ is strictly concave, it follows that its maximum is not at the left of the middle, and that $\widetilde q$ increases on $[0,\frac M2]$.
+
+Now let $(a,b)$ be an interval with its center at the left of the middle. If $b\leq\frac M2$ then $\widetilde q(a)<\widetilde q(b)$, and otherwise $\widetilde q(a)<\widetilde q(M-b)\leq\widetilde q(b)$. So when the interval moves to the left, the integral of $\widetilde q^2$ becomes smaller. By Theorem~\ref{sum} the interval $I_t$ is at the left of the interval $\widetilde I_t$, or equal to it, so $\int B\widetilde q^2\geq\int\widetilde B\widetilde q^2$, and we conclude as in the proof of Theorem~\ref{sym}.
+\end{proof}
+
+Our 3 traps are in this situation, since $\int_t^1(1-r)(\frac{39}{40}r^{1/2}-\frac12)dr>0$ for $0\leq t<1$, and this is what we need in the proof. The theorem has the following consequence, where the number of atoms varies.
+
+\begin{thm}\label{analytic}
+Let $U$ be a single well which is real analytic, with $U''>0$ at the bottom. The spectrum, together with the frequency $\omega_1$ for all the smaller numbers of atoms, determines $U$ inside the cloud, up to a translation and a reflection.
+\end{thm}
+
+\begin{proof}
+The spectrum determines $w$ on $[0,\mu]$, and this gives the chemical potential for each smaller number of atoms. Let $\widetilde U$ be another well with the same data. Near the bottom $z_\pm$ is an analytic function of $\pm\sqrt t$, so $s$ is an analytic function of $t$, and the same is true for $\widetilde s$. By using reflections we can assume $s'\geq0$ and $\widetilde s\,'\geq0$ for small $t$. If $s'\neq\widetilde s\,'$, then one of these functions is strictly larger than the other one on an interval $(0,\tau)$. By Theorem~\ref{order}, the frequencies $\omega_1$ are different when the chemical potential is smaller than $\tau$, and this is a contradiction. So $s'=\widetilde s\,'$ for small $t$, and then $U$ and $\widetilde U$ are equal everywhere, up to a translation, because they are analytic.
+\end{proof}
+
+What about the higher sounds? For $k\geq2$ the symmetric trap is not the extreme one, and in fact there is no extreme one.
+
+\begin{thm}\label{higher}
+Let $U$ be a single well, and let $k\geq2$. There are arbitrarily small changes of $U$, with the same spectrum, which make $\omega_k$ larger, and there are others which make it smaller. So among the single wells with a given spectrum there is none with the largest $\omega_k$.
+\end{thm}
+
+\begin{proof}
+Let $I_t=(a(t),b(t))$, and let $h$ be a smooth function on $(0,\mu)$ which is $0$ near the ends. For small $\varepsilon$ the intervals $I_t+\varepsilon h(t)$ correspond to another single well, with the same function $w$. Let $K$ be the operator from the proof of Theorem~\ref{sum}, and let $q$ be the solution for $\omega_k$, with $\int q'^2=1$. With $P(t)=6m(\mu-t)^{-4}$, the formula for $B$ shows that the derivative of $K$ with respect to $\varepsilon$, at $\varepsilon=0$, is given by
+\[
+ \langle\dot Kq,v\rangle=-\int_0^\mu P\,h\,\big((qv)(b)-(qv)(a)\big)\,dt .
+\]
+The eigenvalue $\nu=\omega_k^{-2}$ is simple, and its derivative is $\langle\dot Kq,q\rangle$. If this is not $0$ for some $h$, then we can use $\varepsilon$ and $-\varepsilon$, and we are done.
+
+Assume now that it is $0$ for all $h$, that is $q(a(t))^2=q(b(t))^2$ for all $t$. Since $k\geq2$, the function $q$ vanishes somewhere inside, and its zeros at the left and at the right of the bottom correspond to each other. Between its last zero and $M$, the function $q^2$ has a maximum at a point $b(t_1)$. By taking the derivative of $q(a)^2=q(b)^2$ we see that $q'(a)$ is $0$ too, for $t=t_1$. Since $B$ has the same value at $a(t)$ and at $b(t)$, the equation $-q''=\omega_k^2Bq$ shows that $q'(a)^2$ and $q'(b)^2$ have the same derivative with respect to $t$. So they are equal, because this is true at $t_1$. Then the derivative of $q(a)^2=q(b)^2$ gives $a'=-b'$, except at isolated points, and so everywhere. This means that the intervals $I_t$ have the same center, and that $U$ is symmetric.
+
+It remains to study the symmetric wells. Let $q_j$ be the other solutions, with eigenvalues $\nu_j$. The first derivative of $\nu$ is $0$, and the second one is
+\[
+ \ddot\nu=-2\int_0^\mu P\,h^2\,(q^2)'(b)\,dt+2\sum_{j\neq k}\frac{\langle\dot Kq,q_j\rangle^2}{\nu-\nu_j} .
+\]
+The function $(q^2)'(b(t))$ changes its sign at $t=t_1$, where $t_1>0$ because $q$ has zeros. We take $h$ supported on a small interval $J$ close to $t_1$, at the left or at the right, where this function is not $0$. Then the first term is at least a constant multiplied by $\int h^2$, with the sign that we want. We have $|v(y)|\leq C\langle v,v\rangle^{1/2}$, so the norm of $\dot Kq$ is at most a constant multiplied by $\int|h|$, and the second term is at most a constant multiplied by $|J|\int h^2$. For a short interval $J$ the first term wins.
+\end{proof}
+
+The proof works for the symmetric wells and $k=1$ too, but there $t_1=0$, and $\omega_1$ can only become smaller. For $k\geq2$ the largest value exists only in the limit, for traps with vertical walls. In \texttt{highest.py} we look for it numerically, for the spectrum of a harmonic trap. For $k=2$ the best limit trap is drawn below in magenta, together with the harmonic one. For $U<0.075\mu$ it is symmetric, then it has a vertical wall at one side, until $U=0.414\mu$, and after that the 2 sides move away in the same way. Its second sound is higher than for the harmonic trap by 4.42 percent, and its first sound is lower by 6.4 percent. So the computation says that all the traps with the spectrum of a harmonic trap have $\omega_2<1.652\,\omega_z$. For $k=3$ the best limit trap has a wall at each side, at different heights, and the third sound is higher by 5.7 percent.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth,font=\small,x=2.7cm,y=2.9cm]
+\draw[->] (-1.1,0)--(1.75,0) node[right] {$z$}; \draw[->] (0,0)--(0,1.2) node[left] {$U/\mu$}; \draw (.03,1)--(-.03,1) node[left] {$1$};
+\draw[dashed] (1.45,.075)--(-1.1,.075) node[left] {$0.075$}; \draw[dashed] (1.45,.414)--(-1.1,.414) node[left] {$0.414$};
+\draw[blue,thick] plot[domain=-1.02:1.02,samples=51] (\x,{\x*\x});
+\draw[magenta,very thick] plot[smooth] coordinates {(-.63,1) (-.579,.9) (-.525,.8) (-.467,.7) (-.405,.6) (-.338,.5) (-.274,.414)}--plot[domain=-.274:.274,samples=21] (\x,{\x*\x})--plot[smooth] coordinates {(.274,.075) (.359,.1) (.501,.15) (.621,.2) (.726,.25) (.822,.3) (.91,.35) (1.013,.414)}--plot[smooth] coordinates {(1.013,.414) (1.077,.5) (1.144,.6) (1.206,.7) (1.264,.8) (1.318,.9) (1.37,1)};
+\end{tikzpicture}
+\end{center}
+
+\section{A force along the axis}
+
+The function $s$ is not visible in the spectrum. In order to see it we add a small constant force $F$ along the axis, so $U$ is replaced by $U-Fz$. For hydrogen this can be done with a gradient of the magnetic field. An atom has a magnetic moment of one Bohr magneton, and a gradient of 3 milligauss per centimeter gives a force which changes the potential by 3 percent of $\mu$ between the center and one end of the cloud. In~\cite{Fr} the axis of the trap is vertical~\cite{Fd}. So the weight of the atoms is already a force of this type, contained in $U$, and a rather large one.
+
+The number of atoms is kept fixed when $F$ changes. For some potentials, as $\log(1+z^2)$, the force opens the trap far away, and we look only at the atoms which stay near the initial cloud. Let $s_0$ be the mean value of $s$ on $[0,\mu]$ with respect to the weight $w$. Then
+\[
+ \frac{s_0}2=\frac{\int z(\mu-U)\,dz}{\int(\mu-U)\,dz} ,
+\]
+as we see by integrating first over $\{U<t\}$.
+
+\begin{thm}\label{force}
+Let $U$ be a single well. The first derivative of the spectrum with respect to the force, at $F=0$, is
+\[
+ \frac{\partial f}{\partial F}(D)=\frac{CD}2\,\big((s-s_0)\,w\big)'(t) ,\qquad t=\mu-\frac{gD}\kappa ,
+\]
+for $0<D<D_0$. In particular it vanishes for all $D$ if and only if $U$ is symmetric with respect to a point, inside the cloud.
+\end{thm}
+
+\begin{proof}
+At a point $z_\pm(t)$ the potential $U-Fz$ is equal to $t-Fz_\pm(t)$. So the ends of the interval $\{U-Fz<t\}$ are $z_\pm+Fz_\pm z_\pm'$, up to terms of order $F^2$, and the length of the interval changes by
+\[
+ F(z_+z_+'-z_-z_-')=\frac F2\,(z_+^2-z_-^2)'=\frac F2\,(sw)' .
+\]
+The chemical potential changes too. The number of atoms is proportional to $\int(\mu-t)w(t)dt$, by Lemma~\ref{slice}, so the change $\delta\mu$ satisfies
+\[
+ \delta\mu\int_0^\mu w\,dt=-\frac F2\int_0^\mu(\mu-t)(sw)'dt=-\frac F2\int_0^\mu sw\,dt ,
+\]
+and $\delta\mu=-\frac12Fs_0$. At a fixed shift $D$ we have to look at the level $t+\delta\mu$, with $t=\mu-gD/\kappa$, and this adds $w'(t)\delta\mu$ to the change of the length. The sum is $\frac F2((s-s_0)w)'$, and we use the formula for $f$ in Lemma~\ref{slice}. If this vanishes, then $(s-s_0)w$ is constant, and it is $0$ for $t\to0$, because $w\to0$. So $s=s_0$, and this means that $U$ is symmetric with respect to the point $\frac12s_0$.
+\end{proof}
+
+We can now prove Theorem~\ref{F}. We know the constants of the model, and we choose the origin of the axis such that $s_0=0$. Here is the precise statement.
+
+\begin{thm}\label{two}
+The spectrum $f$ and its derivative $\partial f/\partial F$ determine $U$ inside the cloud, for a single well, up to a translation. The ends of the intervals $\{U<t\}$ are
+\[
+ z_\pm(t)=\frac{s_0}2+\frac{G(t)}{w(t)}\pm\frac{w(t)}2 ,
+\]
+where $G(t)=\frac12(s-s_0)w$ is the integral over $[0,t]$ of the function given by $\partial f/\partial F$. In particular $f$ and $\partial f/\partial F$ determine all the frequencies $\omega_k$.
+\end{thm}
+
+\begin{proof}
+The spectrum determines $w$, by Lemma~\ref{slice}. The function $\partial f/\partial F$ determines $G'$ by Theorem~\ref{force}, and $G(t)\to0$ for $t\to0$, so it determines $G$. Since $z_\pm=\frac12(s\pm w)$, we get the formula. The equation of sound depends only on $U$ inside the cloud, and a translation does not change its frequencies.
+\end{proof}
+
+Here is the change of the spectrum for the 3 traps in the previous section, as a function of $D/D_0$. The blue line is $0$, since this trap is symmetric. In the 2 other cases there are more atoms with small shifts and fewer atoms with large shifts, and the end of the spectrum moves to the left.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth,font=\small,x=8cm,y=3.4cm]
+\draw[->] (0,0)--(1.12,0) node[right] {$D/D_0$}; \draw[->] (0,-.88)--(0,.5) node[left] {$\partial f/\partial F$};
+\draw (1,.02)--(1,-.02) node[above=3pt] {$1$};
+\draw[blue,thick] (0,0)--(1,0);
+\draw[brown,thick] plot[smooth] coordinates {(0,0) (.02,.014) (.05,.034) (.1,.066) (.15,.095) (.2,.121) (.25,.145) (.3,.165) (.35,.182) (.4,.196) (.45,.204) (.5,.208) (.55,.206) (.6,.196) (.65,.177) (.7,.146) (.75,.098) (.8,.027) (.85,-.082) (.9,-.262) (.95,-.632)};
+\draw[magenta,very thick] plot[smooth] coordinates {(0,0) (.02,.026) (.05,.063) (.1,.119) (.15,.167) (.2,.207) (.25,.24) (.3,.265) (.35,.281) (.4,.289) (.45,.288) (.5,.277) (.55,.256) (.6,.223) (.65,.177) (.7,.114) (.75,.032) (.8,-.075) (.85,-.221) (.9,-.435) (.95,-.834)};
+\end{tikzpicture}
+\end{center}
+
+The program \texttt{force.py} takes the 2 spectra for small opposite forces, and it reconstructs $s-s_0$ from their difference, for the 3 traps. If the force changes the potential by about $10^{-3}\mu$ along the cloud, then the error is about $10^{-7}$, and it is proportional to the square of the force. For real spectra, with noise, one has to be careful near the bottom of the well, where we divide by $w$.
+
+Theorem~\ref{two} is about a derivative, that is about arbitrarily small forces. If we know the spectra for some given forces, even for infinitely many of them, then this may not be enough. In the next result the force $F$ moves the center of the harmonic potential $z^2$ by $\frac F2$, and it does not see some ripples of size $h$.
+
+\begin{thm}\label{grid}
+For each $h>0$ there are $2$ smooth and strictly convex potentials $U_\pm$, as close to $z^2$ as we want, which do not differ by a translation or by a reflection inside a large cloud, such that $U_+-Fz$ and $U_--Fz$ have the same spectrum for all the forces $F=nh$ with $n\in\mathbb Z$, and for every number of atoms.
+\end{thm}
+
+\begin{proof}
+Let $p,q\neq0$ be smooth odd functions of period $h$, with disjoint supports, and vanishing near $0$. We take $U_\pm=z^2+\varepsilon(p\pm q)$ with $\varepsilon>0$ small. Let $F=nh$, and consider the map which is the reflection $z\to nh-z$ on the support of $q$, and the identity elsewhere. The support of $q$ is preserved by this reflection, so the map is bijective, and it preserves the lengths. On the support of $q$ we have $p=0$, the function $z^2-nhz$ does not change, and $q(nh-z)=-q(z)$. So the map transforms $U_+-Fz$ into $U_--Fz$, and for each $t$ the sets $\{U_\pm-Fz<t\}$ have the same length. By Lemma~\ref{slice} the spectra are the same. The potentials $U_\pm$ have their minimum at $0$. They are different because $q\neq0$, and $U_+(-z)$ is different from $U_-(z)$ because $p\neq0$.
+\end{proof}
+
+Here is an example with $h=1$, tested in \texttt{forces.py}, with $U_+$ in magenta and $U_-$ in blue. At right we have $U_\pm-z$, and for the ripples the reflection is the one in the dashed line. These traps have the same time $T$, but not the same sounds. For $\mu=1.44$ and $m=1$ the frequencies $\omega_2$ are $2.2349$ and $2.2353$.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth,font=\small]
+\begin{scope}[x=2.7cm,y=3.2cm]
+\draw[->] (-1.15,0)--(1.25,0) node[right] {$z$}; \draw[->] (0,0)--(0,1.2) node[left] {$U_\pm$};
+\draw[blue,thick] plot[smooth] coordinates {(-1.04,1.082) (-1,1) (-0.96,0.922) (-0.92,0.849) (-0.88,0.779) (-0.84,0.71) (-0.8,0.64) (-0.76,0.578) (-0.72,0.506) (-0.68,0.438) (-0.64,0.382) (-0.6,0.335) (-0.56,0.301) (-0.52,0.27) (-0.48,0.23) (-0.44,0.206) (-0.4,0.185) (-0.36,0.158) (-0.32,0.127) (-0.28,0.091) (-0.24,0.058) (-0.2,0.04) (-0.16,0.021) (-0.12,0.009) (-0.08,0.004) (-0.04,0.002) (0,0) (0.04,0.002) (0.08,0.009) (0.12,0.019) (0.16,0.03) (0.2,0.04) (0.24,0.058) (0.28,0.066) (0.32,0.078) (0.36,0.102) (0.4,0.135) (0.44,0.181) (0.48,0.23) (0.52,0.27) (0.56,0.326) (0.6,0.385) (0.64,0.438) (0.68,0.487) (0.72,0.531) (0.76,0.578) (0.8,0.64) (0.84,0.701) (0.88,0.769) (0.92,0.844) (0.96,0.922) (1,1) (1.04,1.082)};
+\draw[magenta,very thick] plot[smooth] coordinates {(-1.04,1.082) (-1,1) (-0.96,0.922) (-0.92,0.849) (-0.88,0.779) (-0.84,0.71) (-0.8,0.64) (-0.76,0.578) (-0.72,0.531) (-0.68,0.487) (-0.64,0.438) (-0.6,0.385) (-0.56,0.326) (-0.52,0.27) (-0.48,0.23) (-0.44,0.181) (-0.4,0.135) (-0.36,0.102) (-0.32,0.078) (-0.28,0.066) (-0.24,0.058) (-0.2,0.04) (-0.16,0.021) (-0.12,0.009) (-0.08,0.004) (-0.04,0.002) (0,0) (0.04,0.002) (0.08,0.009) (0.12,0.019) (0.16,0.03) (0.2,0.04) (0.24,0.058) (0.28,0.091) (0.32,0.127) (0.36,0.158) (0.4,0.185) (0.44,0.206) (0.48,0.23) (0.52,0.27) (0.56,0.301) (0.6,0.335) (0.64,0.382) (0.68,0.438) (0.72,0.506) (0.76,0.578) (0.8,0.64) (0.84,0.701) (0.88,0.769) (0.92,0.844) (0.96,0.922) (1,1) (1.04,1.082)};
+\end{scope}
+\begin{scope}[shift={(6.3,.95)},x=2.7cm,y=3.2cm]
+\draw[->] (-.65,0)--(1.75,0) node[right] {$z$}; \draw[->] (0,-.3)--(0,.9) node[left] {$U_\pm-z$}; \draw[dashed] (.5,-.3)--(.5,.75);
+\draw[blue,thick] plot[smooth] coordinates {(-0.56,0.861) (-0.52,0.79) (-0.48,0.71) (-0.44,0.646) (-0.4,0.585) (-0.36,0.518) (-0.32,0.447) (-0.28,0.371) (-0.24,0.298) (-0.2,0.24) (-0.16,0.181) (-0.12,0.129) (-0.08,0.084) (-0.04,0.042) (0,0) (0.04,-0.038) (0.08,-0.071) (0.12,-0.101) (0.16,-0.13) (0.2,-0.16) (0.24,-0.182) (0.28,-0.214) (0.32,-0.242) (0.36,-0.258) (0.4,-0.265) (0.44,-0.259) (0.48,-0.25) (0.52,-0.25) (0.56,-0.234) (0.6,-0.215) (0.64,-0.202) (0.68,-0.193) (0.72,-0.189) (0.76,-0.182) (0.8,-0.16) (0.84,-0.139) (0.88,-0.111) (0.92,-0.076) (0.96,-0.038) (1,0) (1.04,0.042) (1.08,0.089) (1.12,0.139) (1.16,0.19) (1.2,0.24) (1.24,0.298) (1.28,0.346) (1.32,0.398) (1.36,0.462) (1.4,0.535) (1.44,0.621) (1.48,0.71) (1.52,0.79) (1.56,0.886)};
+\draw[magenta,very thick] plot[smooth] coordinates {(-0.56,0.886) (-0.52,0.79) (-0.48,0.71) (-0.44,0.621) (-0.4,0.535) (-0.36,0.462) (-0.32,0.398) (-0.28,0.346) (-0.24,0.298) (-0.2,0.24) (-0.16,0.181) (-0.12,0.129) (-0.08,0.084) (-0.04,0.042) (0,0) (0.04,-0.038) (0.08,-0.071) (0.12,-0.101) (0.16,-0.13) (0.2,-0.16) (0.24,-0.182) (0.28,-0.189) (0.32,-0.193) (0.36,-0.202) (0.4,-0.215) (0.44,-0.234) (0.48,-0.25) (0.52,-0.25) (0.56,-0.259) (0.6,-0.265) (0.64,-0.258) (0.68,-0.242) (0.72,-0.214) (0.76,-0.182) (0.8,-0.16) (0.84,-0.139) (0.88,-0.111) (0.92,-0.076) (0.96,-0.038) (1,0) (1.04,0.042) (1.08,0.089) (1.12,0.139) (1.16,0.19) (1.2,0.24) (1.24,0.298) (1.28,0.371) (1.32,0.447) (1.36,0.518) (1.4,0.585) (1.44,0.646) (1.48,0.71) (1.52,0.79) (1.56,0.861)};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+For a molecule with 2 atoms, the method from~\cite{Kl,Re,Ry} gives the potential between the atoms, from the energies of the vibrations and from the constants of rotation. The vibrations give the width of the potential, and the rotation adds a term $L^2/2mr^2$, whose effect at the first order gives the second function. We have the same structure, with $r^{-2}$ replaced by $z$. The difference is that we do not look at the levels of a quantum particle. The width comes from the number of atoms at each density.
+
+What can we do if we do not know the constant $C$, or the number of atoms? The shape of the spectrum gives $w$ up to a constant factor, and Theorem~\ref{two} gives $s$, but not the size of the cloud. One possibility is to use the second derivative with respect to the force. Let $f_F$ be the spectrum for the force $F$, put $H_F(t)=f_F(D)/D$ with $D=\kappa(\mu-t)/g$, let $J_F$ be the integral of $H_F$ from $-\infty$ to $t$, and let $L_F$ be the integral of $J_F$. With dots for the derivatives with respect to $F$ at $F=0$, we have
+\[
+ \frac{\ddot L}H-\Big(\frac{\dot J}H\Big)^2=\frac{w^2}{12}+\ddot\mu\,\frac JH .
+\]
+Indeed $\dot J/H$ is the mean value of $z+\dot\mu$ on the interval $\{U<t\}$, and $\ddot L/H-\ddot\mu J/H$ is the mean value of $(z+\dot\mu)^2$. Here $w=H/C$, and the 2 unknown numbers $C^{-2}$ and $\ddot\mu$ are determined, unless $H^3$ is proportional to $J$, which means that $w$ is proportional to $t^{1/2}$. So this does not work for a harmonic trap, because there the force only moves the cloud. The other possibility is to use the light instead of the force, and this works always. Suppose that the rate of excitation of the atoms at the point $z$ is proportional to $e^{\lambda z}$, where $\lambda$ is known. With 2 equal beams this rate is proportional to the square of their common intensity.
+
+\begin{thm}\label{light}
+Let $U$ be a single well. The $3$ spectra taken with light of rate proportional to $1$, $e^{\lambda z}$ and $e^{-\lambda z}$, with $\lambda\neq0$ known, and each of them measured with an arbitrary unit of intensity, determine the function $a(z)=\kappa(\mu-U(z))/g$ up to a translation.
+\end{thm}
+
+\begin{proof}
+By Lemma~\ref{slice}, at a given shift $D$ the coordinate $z$ of the atoms is uniformly distributed on the interval $\{a>D\}$, with center $\frac s2$ and length $w$. So the 3 spectra $f_0,f_\pm$ satisfy
+\[
+ \frac{f_\pm}{f_0}=C_\pm\,e^{\pm\lambda s/2}\,\frac{\sinh(\lambda w/2)}{\lambda w/2} .
+\]
+The quotient $f_+/f_-$ gives $s$ up to an additive constant. We also know $w=Kh$, where $h=f_0/D$, with an unknown constant $K>0$. Let $h_1>h_2$ be 2 values of $h$. The product $f_+f_-/f_0^2$ gives the quotient of the values of $\sinh(\lambda Kh/2)/(\lambda Kh/2)$ at $h_1$ and $h_2$. As a function of $K$ this quotient is strictly increasing, because $x\coth x$ increases for $x>0$, so it determines $K$. Now we know $s$ and $w$, and the ends of the intervals $\{a>D\}$ are $\frac12(s\pm w)$.
+\end{proof}
+
+Here the shift $D$ is measured in Hz, and the constants $C,g,\kappa$ are not needed. If the unit for $D$ is arbitrary too, then we still know the function $a(z)/D_0$, and so the shape and the length of the cloud. This is tested in \texttt{light.py} for our 3 traps. When $\lambda$ is small, the center of the intervals is visible at the first order in $\lambda$, but the length only at the second order. So it is better to have a light which changes a lot from one end of the cloud to the other. Are 3 lights really necessary? The answer is yes, for every choice of the lights.
+
+\begin{thm}\label{two lights}
+Let $r_1,r_2>0$ be smooth functions. There are $2$ smooth and strictly convex potentials, which do not differ by a translation, such that for both rates $r_1$ and $r_2$ the spectra of the $2$ potentials are equal, up to a constant factor.
+\end{thm}
+
+\begin{proof}
+We choose a point where the derivative of $r_2/r_1$ is not $0$, and near this point we use the coordinate $y=\int r_1dz$, with $y=0$ at the point. Let $R(y)=r_2/r_1$. For an interval $I_D$ of the axis the 2 spectra are proportional to $D\int_{I_D}dy$ and to $D\int_{I_D}R(y)dy$. The first potential is $\mu y^2/L^2$ with $L$ small, so that $I_D$ is the interval $[-v,v]$ with $v=L(1-D/D_0)^{1/2}$. For the second one we use the interval $[b-cv,b+cv]$, where $c\neq1$ is a constant close to $1$, and $b=b(v)$ is the solution of
+\[
+ \int_{-1}^1R(b+cvx)\,dx=\int_{-1}^1R(vx)\,dx .
+\]
+By the implicit function theorem $b$ is a smooth even function of $v$, with $b(0)=0$. So for small $L$ these intervals are increasing with $v$, their ends are the values at $\pm v$ of the function $b(v)+cv$, and they are the intervals of the potential $\mu v^2/L^2$, where $y=b(v)+cv$. When $L$ is small this is strictly convex as a function of $z$, and its second derivative at the bottom is not the same. Both spectra are multiplied by $c$. If $r_2/r_1$ is constant we take $b=0$, at any point. Outside the cloud we continue the potentials as we want.
+\end{proof}
+
+\section{Which sounds are heard}
+
+Now a sound is excited, and we take the spectrum with a short pulse of light, at a given moment of the oscillation. The transverse motion follows the axial one, so the density in the slice at $z$ is as before, with $a(z)$ replaced by $a(z)+\varepsilon u(z)$. Here $u$ is a combination of the functions $u_k$ from Section 1, at the time of the pulse. We consider the first order in $\varepsilon$.
+
+\begin{thm}\label{picture}
+For a single well and for $0<D<D_0$, let $z_-<z_+$ be the points where $a=D$. The derivative of the spectrum with respect to $\varepsilon$ at $\varepsilon=0$ is
+\[
+ \frac{\partial f}{\partial\varepsilon}(D)=C\,D\left(\frac{u(z_+)}{|a'(z_+)|}+\frac{u(z_-)}{|a'(z_-)|}\right) .
+\]
+For a harmonic trap with ends $\pm Z$, and with $D=D_0(1-x^2)$, this is $\frac{u(Zx)+u(-Zx)}{4D_0x^2}\,f(D)$.
+\end{thm}
+
+\begin{proof}
+By Lemma~\ref{slice} we have to find the change of the length of the set $\{a+\varepsilon u>D\}$. Its ends move outside by $\varepsilon u(z_\pm)/|a'(z_\pm)|$, at the first order, and this gives the first formula. For the harmonic trap $a=D_0(1-z^2/Z^2)$, so $|a'|=2D_0x/Z$ at the 2 points $\pm Zx$, and $f(D)=2CDZx$.
+\end{proof}
+
+This is true for each $D<D_0$, but not uniformly near $D_0$, since the end of the spectrum moves. So the spectrum is a picture of the sound. The shift $D$ plays the role of the position, and what we see is the even part of the sound, folded around the center. The odd sounds are silent, in a harmonic trap. The first sounds are, in terms of $x=z/Z$, and up to constants,
+\[
+ u_1=x ,\quad u_2=1-5x^2 ,\quad u_3=x-\frac73x^3 ,\quad u_4=1-14x^2+21x^4 .
+\]
+They are drawn at left, for $k=2,4$ in magenta and brown, and for $k=1,3$ in blue. They are the Jacobi polynomials with parameters $(1,1)$, see~\cite{GA,Pe,St}. At right we see the change of the spectrum for $k=2,4$, given by the previous theorem.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth,font=\small]
+\begin{scope}[x=2.6cm,y=1.5cm]
+\draw[->] (-1.15,0)--(1.25,0) node[right] {$x$}; \draw[->] (0,-1.15)--(0,1.25);
+\draw[blue,dashed] (-1,-1)--(1,1);
+\draw[blue] plot[domain=-1:1,samples=61] (\x,{-(\x-7*\x*\x*\x/3)*.75});
+\draw[brown,thick] plot[domain=-1:1,samples=61] (\x,{(1-14*\x*\x+21*\x*\x*\x*\x)/8});
+\draw[magenta,very thick] plot[domain=-1:1,samples=61] (\x,{-(1-5*\x*\x)/4});
+\end{scope}
+\begin{scope}[shift={(4.9,0)},x=4.4cm,y=1.1cm]
+\draw[->] (0,0)--(1.12,0) node[right] {$D/D_0$}; \draw[->] (0,-1)--(0,1.75) node[right] {$\partial f/\partial\varepsilon$};
+\draw (1,.05)--(1,-.05) node[below] {$1$};
+\draw[magenta,very thick] plot[smooth] coordinates {(0,0) (.05,-.096) (.1,-.184) (.15,-.264) (.2,-.335) (.25,-.397) (.3,-.448) (.35,-.488) (.4,-.516) (.45,-.531) (.5,-.53) (.55,-.512) (.6,-.474) (.65,-.412) (.7,-.32) (.75,-.188) (.8,0) (.84,.21) (.88,.508) (.91,.834) (.94,1.343)};
+\draw[brown,thick] plot[smooth] coordinates {(0,0) (.05,.171) (.1,.285) (.15,.348) (.2,.362) (.25,.334) (.3,.267) (.35,.168) (.4,.041) (.45,-.105) (.5,-.265) (.55,-.429) (.6,-.588) (.65,-.729) (.7,-.837) (.75,-.891) (.8,-.859) (.84,-.738) (.88,-.48) (.91,-.136) (.94,.452)};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+A moment of the spectrum is less precise, but it is easier to measure. It hears a finite number of sounds, and this is true in every harmonic trap, long or not.
+
+\begin{thm}\label{moments}
+Let $V$ be a harmonic potential in $3$ dimensions, with arbitrary frequencies. The small oscillations of the cloud are polynomials, and one can choose a basis of them where each polynomial $u$ of degree $d$ is orthogonal to all the polynomials of smaller degree, in $L^2$ of the cloud. If $d$ is odd, then $u$ is not heard by any moment. If $d=2i$ with $i\geq1$, and if $\varepsilon$ is the relative change of the density in the center, then
+\[
+ \frac{\delta M_j}{M_j}=\varepsilon\,\frac{j(j-1)\cdots(j-i+1)}{(j+\frac72)(j+\frac92)\cdots(j+i+\frac32)} ,
+\]
+with $i$ factors above and $i-1$ factors below. In particular $M_j$ does not hear the oscillations with $d>2j$.
+\end{thm}
+
+\begin{proof}
+The operator $Lu=-\frac1m\nabla\cdot((\mu-V)\nabla u)$ is symmetric in $L^2$ of the cloud, because $\mu-V=0$ on its boundary. It transforms the polynomials of degree at most $d$ into polynomials of degree at most $d$, since $\mu-V$ has degree $2$. This is well-known, see~\cite{Ca,FG,S0}. So $L$ preserves the orthogonal complement of the polynomials of degree at most $d-1$ inside those of degree at most $d$, and it can be diagonalized there, for each $d$. This gives the basis.
+
+The number of atoms is fixed, so $M_j$ is proportional to $\int n^{j+1}$, and its derivative in the direction of $u$ is proportional to $\int n^ju$. For $d$ odd this is $0$ by symmetry. For $d=2i$ we make a linear change of variables, such that the cloud becomes the unit ball and $n$ becomes proportional to $1-r^2$. Let $v(r^2)$ be the mean value of $u$ on the sphere of radius $r$. This is a polynomial of degree at most $i$ in the variable $y=r^2$, with $v(0)=u(0)$, and it is orthogonal to $1,y,\ldots,y^{i-1}$ for the weight $y^{1/2}$ on $[0,1]$. So
+\[
+ v(y)=u(0)\,{}_2F_1\Big(-i,i+\frac32;\frac32;y\Big) .
+\]
+By the formula of Chu and Vandermonde, the integral of this function for the weight $(1-y)^jy^{1/2}$ is
+\[
+ u(0)\,B\Big(\frac32,j+1\Big)\,\frac{(j+1-i)(j+2-i)\cdots j}{(j+\frac52)(j+\frac72)\cdots(j+i+\frac32)} .
+\]
+We multiply by $j+1$, and we divide by the integral of $(1-y)^{j+1}y^{1/2}$, which is $B(\frac32,j+2)$. Since $(j+1)B(\frac32,j+1)=(j+\frac52)B(\frac32,j+2)$, we get the formula.
+\end{proof}
+
+So among all the properties of an oscillation, the moments see only its degree and the density in the center. The choice of the basis is important here, because there are oscillations of different degrees with the same frequency, for instance in a spherical trap.
+
+\begin{thm}\label{heard}
+In a long harmonic trap the moment $M_j$ hears exactly the sounds $k=2,4,\ldots,2j$, with $\delta M_j/M_j$ given by the previous formula, for $k=2i$.
+\end{thm}
+
+\begin{proof}
+The sound $u_k$ is a polynomial of degree $k$ in $z$, orthogonal to the polynomials of smaller degree in $z$ for the weight $\mu-U$, which is proportional to the area of the slice. The mean value over the slices of a polynomial of degree smaller than $k$ in $x,y,z$ is a polynomial of degree smaller than $k$ in $z$. So $u_k$ is orthogonal to these polynomials in $L^2$ of the cloud, and this is all that we need in the previous proof, with $d=k$. For $k$ even $u_k(0)\neq0$, because otherwise $u_k$ would have a double zero there, which is impossible for a solution of the equation of sound.
+\end{proof}
+
+Here are the first values of $\delta M_j/\varepsilon M_j$. They are checked in exact arithmetic in \texttt{heard.py}.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+&$k=2$&$k=4$&$k=6$&$k=8$&$k=10$\\\hline
+mean shift $M_1$&$1$&$0$&$0$&$0$&$0$\\\hline
+$M_2$&$2$&$\frac4{11}$&$0$&$0$&$0$\\\hline
+$M_3$&$3$&$\frac{12}{13}$&$\frac8{65}$&$0$&$0$\\\hline
+$M_4$&$4$&$\frac85$&$\frac{32}{85}$&$\frac{64}{1615}$&$0$\\\hline
+$M_5$&$5$&$\frac{40}{17}$&$\frac{240}{323}$&$\frac{320}{2261}$&$\frac{640}{52003}$\\\hline
+\end{tabular}
+\end{center}
+
+The first column has a simple explanation. For $k=2$ the cloud keeps its shape, and it becomes shorter and denser, then longer and thinner. All the shifts are multiplied by $1+\varepsilon$, so $M_j$ is multiplied by $(1+\varepsilon)^j$, and this is true for large oscillations too. The next picture shows the spectrum during such an oscillation, with $D_0$ multiplied by $1.12$ in magenta, and by $0.88$ in blue. The period of this sound in the trap of~\cite{Fr} is 62 milliseconds.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth,font=\small,x=7cm,y=5.6cm]
+\draw[->] (0,0)--(1.25,0) node[right] {$D$}; \draw[->] (0,0)--(0,.52) node[left] {atoms}; \draw (1,.01)--(1,-.01) node[below] {$D_0$};
+\draw[dashed] plot[smooth] coordinates {(0,0) (.1,.095) (.2,.179) (.3,.251) (.4,.31) (.5,.354) (.6,.379) (.7,.383) (.8,.358) (.87,.314) (.93,.246) (.97,.168) (.99,.099) (1,0)};
+\draw[magenta,very thick] plot[smooth] coordinates {(0,0) (.112,.085) (.224,.16) (.336,.224) (.448,.277) (.56,.316) (.672,.339) (.784,.342) (.896,.319) (.974,.28) (1.042,.22) (1.086,.15) (1.109,.088) (1.12,0)};
+\draw[blue,thick] plot[smooth] coordinates {(0,0) (.088,.108) (.176,.203) (.264,.285) (.352,.352) (.44,.402) (.528,.431) (.616,.436) (.704,.407) (.766,.356) (.818,.28) (.854,.191) (.871,.113) (.88,0)};
+\end{tikzpicture}
+\end{center}
+
+What about the odd sounds? They are heard if the light is not uniform. Suppose that the rate of excitation at the point $z$ is proportional to $1+\eta z/Z$. The atoms are then counted with this weight, both in the spectrum and in its total intensity, and $M_j$ is again the mean value of $D^j$.
+
+\begin{thm}\label{odd}
+In a long harmonic trap, with light of rate proportional to $1+\eta z/Z$ and $0<|\eta|<1$, the total intensity of the spectrum hears exactly the sound $k=1$, and for $j\geq1$ the moment $M_j$ hears exactly the sounds $k=2,3,\ldots,2j+1$.
+\end{thm}
+
+\begin{proof}
+Let $I_j$ be the integral of $D^j$ for the new spectrum, so that $I_0$ is the total intensity, and $M_j=I_j/I_0$. By Lemma~\ref{slice}, the integral of $D^j$ over the slice at $z=Zx$ is proportional to $a^{j+2}/(j+2)$, so the change of $I_j$ is proportional to the integral of $(1+\eta x)(1-x^2)^{j+1}u$ over $[-1,1]$. For the even sounds the term with $\eta x$ gives $0$ by symmetry. For the odd ones only this term contributes, and up to a constant
+\[
+ u_{2i+1}=x\,{}_2F_1\Big(-i,i+\frac52;\frac32;x^2\Big) .
+\]
+With $y=x^2$ we have to integrate this series with the weight $(1-y)^{j+1}y^{1/2}$, and by the formula of Chu and Vandermonde the result is a positive constant multiplied by $(j+1-i)(j+2-i)\cdots j$. This is not $0$ if and only if $i\leq j$. So $I_j$ hears the odd sounds $k=1,3,\ldots,2j+1$, and $I_0$ hears only $k=1$. For $k\geq2$ the changes of $I_j$ and $M_j$ are proportional. For $k=1$ the whole cloud moves, without changing its shape, so the new weight is $1+\eta x$ up to a constant and up to a change of $\eta$, and $M_j$ does not change at the first order, because $I_j/I_0$ does not depend on $\eta$.
+\end{proof}
+
+So the mean shift alone, with this light, hears the sounds $2$ and $3$, and the total intensity hears the first one. Our last result says that we can separate the sounds completely, and here the trap can be arbitrary, but known. We use the spectrum $f$ for uniform light, and the spectrum $f_z$ where each atom is counted with its coordinate $z$. This is proportional to the difference of the 2 spectra for $\eta$ and $-\eta$, if they are measured with the same unit of intensity.
+
+\begin{thm}\label{filter}
+Let $U$ be a known single well, and let $k\geq1$. For $0<D<D_0$ let $z_-<z_+$ be the points where $a=D$, and put
+\[
+ Q_1(D)=\frac{u_k(z_+)-u_k(z_-)}{z_+-z_-} ,\qquad Q_0(D)=u_k(z_-)-z_-Q_1(D) .
+\]
+Then the number $\int(Q_0f+Q_1f_z)\,dD$ hears exactly the sound $k$. For a long harmonic trap we have $Q_1=0$ if $k$ is even, and $Q_0=0$ if $k$ is odd, and the other function is a polynomial, of degree $\frac k2$ or $\frac{k-1}2$.
+\end{thm}
+
+\begin{proof}
+The functions $Q_0,Q_1$ are bounded near $D_0$, and we extend them continuously for $D\geq D_0$. By Lemma~\ref{slice} our number is $C\int\int_0^{a(z)}D\,(Q_0(D)+zQ_1(D))\,dD\,dz$, and its derivative in the direction of a sound $u$ is
+\[
+ C\int a(z)\,\big(Q_0(a(z))+zQ_1(a(z))\big)\,u(z)\,dz .
+\]
+But $Q_0(D)+zQ_1(D)$ is the function of degree $1$ in $z$ which is equal to $u_k$ at the 2 points $z_\pm$. So for $D=a(z)$ its value at $z$ is $u_k(z)$, and we get $C\int a\,u_ku\,dz$. This is the scalar product of $u_k$ and $u$ for the weight $\mu-U$, up to a constant, and the sounds are orthogonal for this weight. In the harmonic case $z_\pm=\pm Zx$ with $D=D_0(1-x^2)$, and $u_k(Zx)$ is a polynomial in $x^2$, multiplied by $x$ if $k$ is odd.
+\end{proof}
+
+In the harmonic case, with $y=D/D_0$, the polynomials $Q_1$ for $k=1,3$ and $Q_0$ for $k=2,4$ are proportional to
+\[
+ q_1=1 ,\quad q_2=5y-4 ,\quad q_3=7y-4 ,\quad q_4=21y^2-28y+8 .
+\]
+For instance $q_4$ needs only the first 2 moments of the spectrum. So if the cloud oscillates in a complicated way, then the area and the first 2 moments, as functions of time, are enough for finding the frequencies $\omega_2$ and $\omega_4$ separately. If the line is broadened by a known law, then these polynomials have to be corrected. For a symmetric law with variance $\sigma^2$, in the units of $y$, the polynomial $q_4$ is replaced by $q_4-21\sigma^2$, and $q_1,q_2,q_3$ do not change. The case of a general trap is tested in \texttt{filters.py}, for our 3 traps. In an asymmetric trap the moments hear all the sounds, but the numbers in the theorem hear only one.
+
+\section{Corrections in a real cloud}
+
+In the experiment~\cite{Fr} only 5 percent of the atoms are in the condensate. The others form a normal gas, at a temperature of about 45 microkelvins, which is 24 times larger than $\mu/k_B$. This gas occupies a much larger volume, and at the center its density is only 3 percent of the density of the condensate. In the simplest theory its atoms count twice in the shift. Then the atoms which are outside the condensate have shifts of at most 0.06 MHz, which is 3 percent of the largest observed shift, and they hide this part of the spectrum. The line of the condensate itself is moved by the same quantity, up to a correction of 1 percent, since the normal gas is a bit less dense where the condensate is dense, see \texttt{scales.py}. But with this theory the largest shift of 1.8 MHz means a density of $9.8\cdot10^{15}$ in the condensate, and by~\cite{Fr} about 25 percent of the atoms would be condensed, which is too much. This is why it is assumed in~\cite{Fr} that the atoms of the condensate have the same shift as those of a normal gas. The problem is the subject of~\cite{GA,GB}.
+
+What do we know about sound, if the shifts smaller than $\varepsilon D_0$ are hidden? For the mean shift the answer is simple. In a harmonic trap with $\varepsilon=\frac1{10}$ the hidden atoms are 1.8 percent of the condensate, and if we forget them, then the mean shift becomes 1.6 percent too large. For the time $T$ the problem is more serious, because the sound is slow near the ends of the cloud. The hidden atoms are those which are close to the boundary.
+
+\begin{thm}\label{hidden}
+Let $U$ be convex, and assume that the spectrum is known only for $D>\varepsilon D_0$. Put $t_\varepsilon=(1-\varepsilon)\mu$. Then the best bounds for the time of sound are $T_-\leq T\leq T_+$, where
+\[
+ T_-=(2m)^{1/2}\int_0^{t_\varepsilon}\frac{dw(t)}{(\mu-t)^{1/2}} ,\qquad T_+=T_-+2\,(2m\varepsilon\mu)^{1/2}\,w'(t_\varepsilon) .
+\]
+If the trap is harmonic, then
+\[
+ \frac{T_-}T=\frac2\pi\arcsin\sqrt{1-\varepsilon} ,\qquad\frac{T_+}T=\frac{T_-}T+\frac2\pi\sqrt{\frac\varepsilon{1-\varepsilon}}=1+\frac2{3\pi}\,\varepsilon^{3/2}+\ldots
+\]
+when $\varepsilon\to0$. So the upper bound is much better than the lower one.
+\end{thm}
+
+\begin{proof}
+The known part of the spectrum gives $w(t)$ for $t<t_\varepsilon$. Since $w$ is concave and increasing, we have $0\leq w'(t)\leq w'(t_\varepsilon)$ for $t>t_\varepsilon$. By integrating $(\mu-t)^{-1/2}$ from $t_\varepsilon$ to $\mu$ we get $2(\varepsilon\mu)^{1/2}$, and this proves the inequalities. The bounds are attained in the limit where $w$ is constant after $t_\varepsilon$, that is for a trap with 2 vertical walls, and in the limit where the graph of $w$ is a line after $t_\varepsilon$. For the harmonic trap $w$ is proportional to $t^{1/2}$, and the integrals are elementary.
+\end{proof}
+
+So one should continue $w$ by a line. This gives an upper bound for $T$, and for a harmonic trap the error is only 0.7 percent for $\varepsilon=\frac1{10}$, and 0.25 percent for $\varepsilon=\frac1{20}$. The lower bound can be improved if we also know the total number of atoms in the condensate, because then we know how many atoms are hidden.
+
+\begin{thm}\label{number}
+In the situation of the previous theorem, assume that $N$ is known too. Then we know the integral $E$ of $(\mu-t)(w(t)-w(t_\varepsilon))$ over $[t_\varepsilon,\mu]$, and with $\eta=6E/(\varepsilon\mu)^3w'(t_\varepsilon)$ the best bounds are
+\[
+ 1-(1-\eta)^{1/6}\leq\frac{T-T_-}{T_+-T_-}\leq\eta ,
+\]
+where $0\leq\eta\leq1$.
+\end{thm}
+
+\begin{proof}
+Put $h=\varepsilon\mu$. The function $w'(t_\varepsilon+v)/w'(t_\varepsilon)$ decreases, with values between $0$ and $1$, so it is the probability of $S>v$, for a random number $S$ in $[0,h]$. By integrating we get
+\[
+ \frac E{w'(t_\varepsilon)}=\Big\langle\int_0^h(h-v)\min(v,S)\,dv\Big\rangle=\frac16\,\big\langle h^3-(h-S)^3\big\rangle ,
+\]
+so $\eta=\langle X\rangle$ with $X=1-(1-S/h)^3$. In the same way the quotient in the statement is the mean value of $1-(1-S/h)^{1/2}$, which is $1-(1-X)^{1/6}$. This is a convex function of $X$ on $[0,1]$, with the values $0$ and $1$ at the ends. So its mean value is between its value at $\eta$ and the value $\eta$ of the chord. The bounds are attained in the limit, for $S$ constant, and for $S$ with the values $0$ and $h$ only.
+\end{proof}
+
+Here are the bounds for $T$ when the true trap is harmonic, divided by the true value, with the lower ones rounded down, and the upper ones rounded up. They are computed in \texttt{hidden.py}.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+$\varepsilon$&$0.2$&$0.1$&$0.05$&$0.02$\\\hline
+without $N$&$0.704$ to $1.024$&$0.795$ to $1.008$&$0.856$ to $1.003$&$0.909$ to $1.001$\\\hline
+with $N$&$0.846$ to $1.014$&$0.903$ to $1.005$&$0.939$ to $1.002$&$0.967$ to $1.001$\\\hline
+\end{tabular}
+\end{center}
+
+The next picture shows the function $w$ for a harmonic trap, with the 2 extreme continuations for $\varepsilon=\frac15$, and the bounds as functions of $\varepsilon$. The darker region is for a known $N$.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth,font=\small]
+\begin{scope}[x=4.6cm,y=2.9cm]
+\fill[black!8] (.8,0) rectangle (1,1.12);
+\draw[->] (0,0)--(1.15,0) node[right] {$t/\mu$}; \draw[->] (0,0)--(0,1.2) node[left] {$w$};
+\draw[magenta,very thick] plot[domain=0:.8944,samples=41] ({\x*\x},\x);
+\draw[blue,thick] (.8,.8944)--(1,.8944); \draw[blue,thick] (.8,.8944)--(1,1.0062); \draw[magenta,dashed] plot[domain=.8944:1,samples=11] ({\x*\x},\x);
+\draw (.8,.02)--(.8,-.02) node[below] {$1-\varepsilon$}; \draw (1,.02)--(1,-.02) node[below] {$1$}; \node at (.9,.35) {hidden};
+\end{scope}
+\begin{scope}[shift={(7,0)},x=27cm,y=9cm]
+\fill[magenta!12] (0,.32) plot[smooth] coordinates {(0,.32) (.002,.292) (.005,.275) (.01,.256) (.02,.23) (.04,.192) (.06,.162) (.08,.137) (.1,.115) (.12,.095) (.14,.076) (.16,.058) (.18,.041) (.2,.025)}--plot[smooth] coordinates {(.2,.343) (.18,.339) (.16,.336) (.14,.333) (.12,.33) (.1,.327) (.08,.325) (.06,.323) (.04,.322) (.02,.321) (0,.32)}--cycle;
+\fill[magenta!28] (0,.32) plot[smooth] coordinates {(0,.32) (.002,.313) (.005,.307) (.01,.299) (.02,.287) (.04,.268) (.06,.252) (.08,.237) (.1,.224) (.12,.211) (.14,.2) (.16,.188) (.18,.177) (.2,.167)}--plot[smooth] coordinates {(.2,.334) (.15,.329) (.1,.3245) (.05,.3215) (0,.32)}--cycle;
+\draw[->] (0,0)--(.225,0) node[right] {$\varepsilon$}; \draw[->] (0,0)--(0,.385);
+\foreach \x/\l in {.05/0.05,.1/0.1,.15/0.15,.2/0.2} \draw (\x,.006)--(\x,-.006) node[below] {$\l$};
+\foreach \y/\l in {.02/0.7,.12/0.8,.22/0.9,.32/1} \draw (.002,\y)--(-.002,\y) node[left] {$\l$};
+\draw[magenta,thick] plot[smooth] coordinates {(0,.32) (.002,.292) (.005,.275) (.01,.256) (.02,.23) (.04,.192) (.06,.162) (.08,.137) (.1,.115) (.12,.095) (.14,.076) (.16,.058) (.18,.041) (.2,.025)};
+\draw[magenta,very thick] plot[smooth] coordinates {(0,.32) (.02,.321) (.04,.322) (.06,.323) (.08,.325) (.1,.327) (.12,.33) (.14,.333) (.16,.336) (.18,.339) (.2,.343)};
+\node at (.045,.075) {$T_-<T<T_+$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+The ends of the cloud are a problem for another reason too. In the approximation of Thomas and Fermi we neglected the kinetic energy. This is good if $\mu-U$ is much larger than $\hbar\omega$, but near the ends the atoms are in the ground state of the transverse motion, and their energy cannot be smaller than $\hbar\omega$. For $\mu=10\hbar\omega$ the part of the cloud with $\mu-U<\hbar\omega$ contains only 0.03 percent of the atoms, but the sound needs 20 percent of the time $T$ for crossing it. Here is a simple computation, which uses a formula of Mu\~noz Mateo and Delgado~\cite{MD}. If $n_1$ is the number of atoms on each unit of length of the axis, then they find $\mu-U=\hbar\omega(1+4a_{11}n_1)^{1/2}$. This is an approximation, but a very good one.
+
+\begin{thm}\label{kinetic}
+Assume that $\mu-U=\hbar\omega(1+4a_{11}n_1)^{1/2}$, with $U=\frac12m\omega_z^2z^2$, and put $r=\hbar\omega/\mu$. Then sound goes from one end of the cloud to the other in the time
+\[
+ \frac{2\pi}{\omega_z}\cdot\frac2\pi\int_0^{\pi/2}\left(\frac{r+(1-r)\cos^2\theta}{2r+(1-r)\cos^2\theta}\right)^{1/2}d\theta ,
+\]
+which is smaller than $2\pi/\omega_z$, and the first sound still has the frequency $\omega_z$.
+\end{thm}
+
+\begin{proof}
+Put $\Delta=\mu-U$. As in the proof of Theorem~\ref{KP}, the long waves satisfy $\frac{dn_1}{d\Delta}\cdot\frac{\partial^2u}{\partial t^2}=\frac1m\cdot\frac\partial{\partial z}\big(n_1\frac{\partial u}{\partial z}\big)$, so we have $mc^2=n_1\frac{d\Delta}{dn_1}=(\Delta^2-\hbar^2\omega^2)/2\Delta$. The ends of the cloud are the points $\pm Z$ where $\Delta=\hbar\omega$, and for $z=Z\sin\theta$ we have $\Delta=\mu(r+(1-r)\cos^2\theta)$ and $\Delta-\hbar\omega=\mu(1-r)\cos^2\theta$. So $\int dz/c$ is the integral in the statement. For the last assertion, $u=z\cos\omega_zt$ is a solution, because $\Delta'=-m\omega_z^2z$.
+\end{proof}
+
+In \texttt{radial.py} we do not use this formula, and we compute the ground state of the transverse motion for each value of $\mu-U$. Here are the results. We also have the constant which replaces $\frac34$ in the formula for $\langle c^2\rangle$, and the frequencies of the sounds $2$ and $3$.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+$\mu/\hbar\omega$&$5$&$10$&$20$&$40$&$\infty$\\\hline
+time of sound, multiplied by $\omega_z/2\pi$&$0.842$&$0.885$&$0.917$&$0.941$&$1$\\\hline
+the same, with the simple formula&$0.841$&$0.884$&$0.916$&$0.940$&$1$\\\hline
+$\langle c^2\rangle$, divided by $g\bar D/m\kappa$&$0.775$&$0.758$&$0.752$&$0.751$&$0.750$\\\hline
+$\omega_2/\omega_z$&$1.597$&$1.586$&$1.583$&$1.582$&$1.581$\\\hline
+$\omega_3/\omega_z$&$2.170$&$2.138$&$2.127$&$2.123$&$2.121$\\\hline
+\end{tabular}
+\end{center}
+
+In the experiment $\mu/\hbar\omega$ is about $10$ or $20$, depending on the constant $\kappa$. So the time of sound is about 87 or 90 milliseconds, instead of 98. On the other hand the formula for $\langle c^2\rangle$ and the frequencies of the first sounds change by about 1 percent or less. The reason is that they do not depend much on the ends of the cloud. The next picture shows the simple formula as a function of $\hbar\omega/\mu$, and the points are those in the first line of the table.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth,font=\small,x=40cm,y=14cm]
+\draw[->] (0,.8)--(.22,.8) node[right] {$\hbar\omega/\mu$}; \draw[->] (0,.8)--(0,1.03) node[right] {time of sound, multiplied by $\omega_z/2\pi$};
+\foreach \x in {0.05,0.1,0.15,0.2} \draw (\x,.803)--(\x,.797) node[below] {$\x$};
+\foreach \y/\l in {.85/0.85,.9/0.9,.95/0.95,1/1} \draw (.001,\y)--(-.001,\y) node[left] {$\l$};
+\draw[magenta,very thick] plot[smooth] coordinates {(0,1) (.002,.983) (.005,.973) (.01,.962) (.02,.946) (.03,.935) (.04,.925) (.05,.916) (.07,.902) (.1,.884) (.13,.869) (.16,.856) (.2,.841)};
+\foreach \x/\y in {.025/.941,.05/.917,.1/.885,.2/.842} \fill[blue] (\x,\y) circle (2pt);
+\end{tikzpicture}
+\end{center}
+
+Another problem is the shape of the trap. In~\cite{Fr} the atoms are held by a magnetic field, and the potential is proportional to the length of the field. If $\theta$ is the energy of an atom in the field at the bottom of the trap, then the potential is given by the formula in the next theorem, which is harmonic in the transverse directions only for $V$ much smaller than $\theta$.
+
+\begin{thm}\label{magnet}
+Consider the trap $V+\theta=(\alpha^2\rho^2+(U+\theta)^2)^{1/2}$, and put $x=\frac{\mu-U}{\mu+\theta}$ and $\lambda=\frac\mu{\mu+\theta}$. Then
+\[
+ mc^2=\frac{\mu-U}2\cdot\frac{1-\frac23x}{1-\frac12x} .
+\]
+The time of sound is between $T$ and $T\,\big(\frac{1-\lambda/2}{1-2\lambda/3}\big)^{1/2}$, where $T$ is the period of an atom of energy $\mu$ on the axis, and
+\[
+ \frac{2(3-2\lambda)^2}{3(2-\lambda)(4-3\lambda)}\cdot\frac{g\bar D}{m\kappa}\leq\langle c^2\rangle\leq\frac34\cdot\frac{g\bar D}{m\kappa} ,
+\]
+for every potential $U$ with a single well.
+\end{thm}
+
+\begin{proof}
+In a slice, the area where $V$ is in an interval of length $dV$ is $2\pi(V+\theta)dV/\alpha^2$. With $r=\mu-V=gn$ and $H=\mu+\theta$, the values of $r$ are distributed on $[0,\mu-U]$ with a density proportional to $H-r$. So $mc^2=g\bar n$ is the quotient of the integrals of $r(H-r)$ and of $H-r$, and this is the first formula. The last factor decreases from $1$ when $x$ increases, and $x\leq\lambda$, so the time $\int dz/c$ is between the 2 bounds. For the mean values, in each slice the quotient of $mc^2\kappa$ and of $g$ times the mean shift is
+\[
+ \frac{\big(\int r(H-r)dr\big)^2}{\int(H-r)dr\int r^2(H-r)dr}=\frac{2(3-2x)^2}{3(2-x)(4-3x)} .
+\]
+The derivative of its logarithm has the sign of $-2(1-x)$. So the quotient decreases from $\frac34$, and we take the mean value over the slices.
+\end{proof}
+
+In~\cite{Fr} we have $\theta/k_B=35$ microkelvins, and $\lambda=0.051$. So the time of sound is larger by at most 0.44 percent than the period $T$, and the constant $\frac34$ becomes a number between $0.746$ and $0.75$. If there is another potential $L(z)$ along the axis, as the weight of the atoms, then it is contained in $U$, and we have the same formulas with $x=(\mu-U)/(\mu+\theta-L)$. In the experiment the largest value of $x$ is still $0.051$. These corrections, tested in \texttt{magnet.py}, are much smaller than the uncertainty on $\kappa$.
+
+The heat has another effect. Even inside the condensate there are thermal sounds. The first one contains about $10^5$ quanta at 45 microkelvins, so it can be treated as a classical wave. Do these waves change the mean shift, and the speed which we compute from it? One could think that they do, because the fluctuations of the density increase the integral of $n^2$. But the heat also makes the cloud longer, and the 2 effects cancel.
+
+\begin{thm}\label{heat}
+Consider the condensate in a long harmonic trap as a classical fluid, where the sounds $k=1,\ldots,K$, with $K\geq2$, are in thermal equilibrium at temperature $\Theta$. When $\Theta\to0$, for a fixed number of atoms, the mean shift is $\bar D(0)+O(\Theta^2)$, so it does not change at the first order.
+\end{thm}
+
+\begin{proof}
+We describe the state of the cloud by a function $Y$, where $Y(z)$ is the new position of the slice of atoms which is at $z$ in the ground state. For the sound $u_k$ the displacement $Y(z)-z$ is proportional to $u_k'$, so for the first $K$ sounds $Y$ is a polynomial of degree at most $K-1$. The kinetic energy is a quadratic form in the derivative of $Y$ with respect to the time, and it does not depend on $Y$. Let $n_1(z)$ be the number of atoms on each unit of length in the ground state. If the transverse density is the one of smallest energy, then the potential energy is $E=X+W$, with
+\[
+ X=\frac{m\omega_z^2}2\int n_1Y^2\,dz ,\qquad W=\frac23\Big(\frac{gm\omega^2}\pi\Big)^{1/2}\int n_1^{3/2}(Y')^{-1/2}\,dz .
+\]
+Here $W$ is the energy of the transverse motion in the trap and of the interaction. The derivative of $E$ with respect to $g$ is $\frac12\int n^2$, and it is also $W/2g$, so the mean shift is $\bar D=\frac\kappa N\langle\int n^2\rangle=\frac\kappa{gN}\langle W\rangle$.
+
+If we replace $Y$ by $\alpha Y$, then $X$ is multiplied by $\alpha^2$, and $W$ by $\alpha^{-1/2}$. The polynomials $Y$ of degree at most $K-1$ with $Y'>0$ form a cone of dimension $K$, so the integral of $e^{-E(\alpha Y)/k_B\Theta}$ over this cone is proportional to $\alpha^{-K}$. By taking the derivative at $\alpha=1$ we get $2\langle X\rangle-\frac12\langle W\rangle=Kk_B\Theta$, and so
+\[
+ \langle W\rangle=\frac25\,\big(2\langle E\rangle-Kk_B\Theta\big) .
+\]
+The function $E$ is the sum of a positive quadratic form and of a convex function, and its minimum is at $Y=z$, inside the cone. So the method of Laplace gives $\langle E\rangle=E_{\min}+\frac K2k_B\Theta+O(\Theta^2)$, and the terms of order $\Theta$ cancel.
+\end{proof}
+
+Let us check this for the sound $k=2$. When the cloud is longer by a factor $b$, its energy is a constant multiplied by $b^2+4b^{-1/2}$, where the first term comes from the axial trap, and the second one from the other forces. The mean shift is proportional to $b^{-1/2}$. For a small temperature, let $\delta$ be the variance of $b$. The convexity of $b^{-1/2}$ gives the relative change $+\frac38\delta$. The energy is not symmetric around $b=1$, so the mean value of $b$ is $1+\frac34\delta$, and this gives $-\frac38\delta$. The program \texttt{thermal.py} computes the 2 terms and their sum. If $A$ is the constant in the energy, and $t=k_B\Theta/A$, then the relative change of the mean shift is $-\frac3{400}t^2$, up to smaller terms.
+
+The small parameter in the theorem is $k_B\Theta/N\mu$, which is $2\cdot10^{-8}$ in the experiment. But the number $K$ is fixed in the theorem, and we cannot use it for all the thermal sounds, because the high ones are very large at the ends of the cloud. In the approximation of small waves, the typical relative stretching of the ends is 3 percent for $K=10$, 36 percent for $K=20$, and more than 100 percent for $K=27$, see \texttt{thermal.py}. So for the high sounds the question is open.
+
+What happens if $U$ is not harmonic? In general the mean shift is $\bar D=\frac{2\kappa}N\cdot\frac{\partial\Phi}{\partial g}$, where $\Phi$ is the free energy, see for instance~\cite{DS}. Each sound with $\hbar\omega_k$ much smaller than $k_B\Theta$ adds $k_B\Theta\log(\hbar\omega_k/k_B\Theta)$ to the free energy, at the first order in $\Theta$, and so it changes $\bar D$ by $\frac{2\kappa}Nk_B\Theta\,\frac\partial{\partial g}\log\omega_k$. For a potential proportional to $|z|^q$ we have $\mu$ proportional to $g^{q/(2q+1)}$ and $\omega_k$ to $\mu^{(q-2)/2q}$. So each sound changes the mean shift by the factor
+\[
+ 1+\frac{(3q+1)(q-2)}{2q(2q+1)}\cdot\frac{k_B\Theta}{N\mu} ,
+\]
+which is extremely close to $1$ in the experiment, and equal to $1$ only for $q=2$.
+
+\section{Experiments, programs and questions}
+
+Our formulas suggest the following measurements. The last column says if one needs the constant $\kappa$, that is the scattering length $a_{12}$.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|l|l|c|}
+\hline
+we measure&we learn&$\kappa$\\\hline
+the mean shift&the mean value of $c^2$&yes\\\hline
+the shape of the spectrum&the time of sound, compared with $2\pi/\omega_b$&no\\\hline
+the shape of the spectrum&the best upper bound for $\omega_1T$&no\\\hline
+the spectrum, and its derivative for a force&the asymmetry of the trap&yes\\\hline
+3 spectra, with 3 different lights&the shape and the length of the cloud&no\\\hline
+the mean shift as a function of time&the frequency $\omega_2$&no\\\hline
+$M_1$ and $M_2$ as functions of time&the frequencies $\omega_2$ and $\omega_4$, separately&no\\\hline
+\end{tabular}
+\end{center}
+
+The first thing to try is the sound $k=2$, whose frequency is 16.1 Hz in the trap of~\cite{Fr}. The mean shift should oscillate with this frequency. As a control one can move the whole cloud, which is the sound $k=1$, and then the spectrum for uniform light should not change.
+
+In the experiment at MIT one sweep over the spectrum required 0.94 seconds~\cite{Fd}, which is almost 10 periods of the first sound. In such a sweep each shift is measured at another moment of the oscillation. In order to hear a sound one has to excite it, and to take the spectrum with short pulses, always at the same time after the excitation. A pulse of half a millisecond is very short compared with the period of 62 milliseconds of the sound $k=2$, and it can distinguish 2 shifts at a distance of 2 kHz, which is 0.1 percent of $D_0$. The pulse should not have sharp ends, because then the line decreases only as $D^{-2}$ far from its center, and it has no mean value. The sounds live long enough. The damping by the thermal atoms, estimated as for a uniform gas~\cite{PS}, takes about 40 periods. The loss rate of the condensate is 1.6 per second for a typical density~\cite{Fd}. So it loses about 9 percent of its atoms during one period of this sound, and they are replaced by others from the normal gas.
+
+As far as we know there is no hydrogen condensate at the moment, but there are new and larger magnetic traps, and new sources of cold atoms~\cite{Se}. The other candidate is metastable helium. In~\cite{No} the line of a condensate of helium was measured, and its shape agrees with the model of~\cite{Ki}. There the trap is made of light, and it acts differently on the 2 states of the atom, so Lemma~\ref{slice} has to be modified. In the later experiment~\cite{Rg} the wavelength of the trap is chosen such that this difference disappears, and our formulas can be used, if the trap is long. But this line is excited with only one photon, so the motion of the condensate changes it too, by the Doppler effect, see~\cite{SK}.
+
+The programs are written in Python, and they accompany this paper, together with their outputs. The theorems do not depend on them.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{|l|l|}
+\hline
+\texttt{scales.py}&the numbers of the experiment\\\hline
+\texttt{speed.py}&the mean speed of sound, and the bounds in Section 2\\\hline
+\texttt{period.py}, \texttt{lowest.py}&the sounds in a given trap, and the tables in Sections 3 and 4\\\hline
+\texttt{symmetric.py}&the comparison with the symmetric trap, and random traps\\\hline
+\texttt{highest.py}&the higher sounds, and the best limit traps\\\hline
+\texttt{force.py}, \texttt{light.py}&the reconstruction of the trap, with a force or with light\\\hline
+\texttt{forces.py}&2 traps with the same spectra for infinitely many forces\\\hline
+\texttt{heard.py}&the sounds heard by the moments, in exact arithmetic\\\hline
+\texttt{filters.py}&the measurements which hear only one sound\\\hline
+\texttt{hidden.py}, \texttt{magnet.py}&the hidden part of the spectrum, and the magnetic trap\\\hline
+\texttt{radial.py}&the kinetic energy of the transverse motion\\\hline
+\texttt{thermal.py}&the thermal sounds\\\hline
+\texttt{figures.py}&the coordinates of the points in the pictures\\\hline
+\end{tabular}
+\end{center}
+
+We end with 3 questions.
+
+\begin{question}\label{q1}
+Given a spectrum, what is the supremum of $\omega_2$ over all the single wells, and is it always attained by a limit trap with only one vertical wall?
+\end{question}
+
+By Theorem~\ref{higher} this supremum is not attained by a single well. We computed it only numerically, for the spectrum of a harmonic trap and for the one in Section 3. One can ask the same question for the convex wells.
+
+\begin{question}\label{q2}
+For a given number of atoms, do the spectrum and the frequencies $\omega_1,\omega_2,\omega_3,\ldots$ determine $U$ inside the cloud, up to a translation and a reflection?
+\end{question}
+
+With the spectrum we know the function $w$, so there is only one unknown function $s$, and there is one sequence of numbers. If the number of atoms can vary and $U$ is analytic, then by Theorem~\ref{analytic} the first frequency is enough.
+
+\begin{question}\label{q3}
+How does the mean shift depend on the temperature, when all the atoms are taken into account?
+\end{question}
+
+The formula $\bar D=\frac{2\kappa}N\cdot\frac{\partial\Phi}{\partial g}$ remains true for the whole gas, where it is a form of the sum rule from~\cite{Ok}. In~\cite{GA} the thermal excitations of the condensate contain about 20 percent of its atoms, and they are important for the size of the shift. In the simplest theory $n^2$ is replaced by $n_c^2+4n_cn_T+2n_T^2$, where $n_c$ and $n_T$ are the densities of the condensate and of the normal gas. By Theorem~\ref{heat} the first sounds do not contribute at the first order, in a harmonic trap. So the effect should come from the short waves, and it would be interesting to compute it with the free energy.
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+\bibitem{AB} T. Alieva, M.J. Bastiaans and L. Stankovic, Signal reconstruction from two close fractional Fourier power spectra, \emph{IEEE Trans. Signal Process.} \textbf{51} (2003), 112-123.
+\bibitem{An} M.R. Andrews, D.M. Kurn, H.J. Miesner, D.S. Durfee, C.G. Townsend, S. Inouye and W. Ketterle, Propagation of sound in a Bose-Einstein condensate, \emph{Phys. Rev. Lett.} \textbf{79} (1997), 553-556.
+\bibitem{As} M. Asorey, J.F. Cari\~nena, G. Marmo and A. Perelomov, Isoperiodic classical systems and their quantum counterparts, \emph{Ann. Physics} \textbf{322} (2007), 1444-1465.
+\bibitem{BC} Banica 2.2 and Codex 6.3, Acoustic properties of superfluid helium-4, \href{https://doi.org/10.5281/zenodo.25633641}{\mbox{zenodo:25633641}} (2026).
+\bibitem{BS} P.R. Beesack and B. Schwarz, On the zeros of solutions of second-order linear differential equations, \emph{Canad. J. Math.} \textbf{8} (1956), 504-515.
+\bibitem{Be} L. Berwald, Verallgemeinerung eines Mittelwertsatzes von J. Favard f\"ur positive konkave Funktionen, \emph{Acta Math.} \textbf{79} (1947), 17-37.
+\bibitem{Cp} P. Capuzzi, P. Vignolo, F. Federici and M.P. Tosi, Sound propagation in elongated superfluid fermionic clouds, \emph{Phys. Rev. A} \textbf{73} (2006), 021603.
+\bibitem{Ca} Y. Castin, Bose-Einstein condensates in atomic gases: simple theoretical results, in ``Coherent atomic matter waves'', Springer (2001), 1-136.
+\bibitem{CL} Codex 6.3 and Lynx 2.2, Sound speeds in a Gross-Pitaevskii gas of sodium atoms, \href{https://doi.org/10.5281/zenodo.25553539}{\mbox{zenodo:25553539}} (2026).
+\bibitem{Cr} A.D.D. Craik, The origins of water wave theory, \emph{Annu. Rev. Fluid Mech.} \textbf{36} (2004), 1-28.
+\bibitem{DS} G. De Rosi and S. Stringari, Hydrodynamic versus collisionless dynamics of a one-dimensional harmonically trapped Bose gas, \emph{Phys. Rev. A} \textbf{94} (2016), 063605.
+\bibitem{FG} M. Fliesser and R. Graham, Hidden symmetry of collisionless sound of Bose condensates in anisotropic traps, \emph{Phys. Rev. A} \textbf{59} (1999), R27-R30.
+\bibitem{Fd} D.G. Fried, Bose-Einstein condensation of atomic hydrogen, PhD thesis, MIT (1999).
+\bibitem{Fr} D.G. Fried, T.C. Killian, L. Willmann, D. Landhuis, S.C. Moss, D. Kleppner and T.J. Greytak, Bose-Einstein condensation of atomic hydrogen, \emph{Phys. Rev. Lett.} \textbf{81} (1998), 3811-3814.
+\bibitem{GA} C.W. Gardiner and A.S. Bradley, Analysis of $g_2$ for the cold collision frequency shift in the hydrogen condensate experiments, \emph{J. Phys. B} \textbf{34} (2001), 4663-4672.
+\bibitem{GB} C.W. Gardiner and A.S. Bradley, Theory of the cold collision frequency shift in 1S-2S spectroscopy of Bose-Einstein-condensed and non-condensed hydrogen, \emph{J. Phys. B} \textbf{34} (2001), 4673.
+\bibitem{JDD} M.J. Jamieson, A. Dalgarno and J.M. Doyle, Scattering lengths for collisions of ground state and metastable state hydrogen atoms, \emph{Mol. Phys.} \textbf{87} (1996), 817-826.
+\bibitem{KP} G.M. Kavoulakis and C.J. Pethick, Quasi-one-dimensional character of sound propagation in elongated Bose-Einstein condensed clouds, \emph{Phys. Rev. A} \textbf{58} (1998), 1563-1566.
+\bibitem{Ki} T.C. Killian, 1S-2S spectrum of a hydrogen Bose-Einstein condensate, \emph{Phys. Rev. A} \textbf{61} (2000), 033611.
+\bibitem{K1} T.C. Killian, D.G. Fried, L. Willmann, D. Landhuis, S.C. Moss, T.J. Greytak and D. Kleppner, Cold collision frequency shift of the 1S-2S transition in hydrogen, \emph{Phys. Rev. Lett.} \textbf{81} (1998), 3807-3810.
+\bibitem{Kl} O. Klein, Zur Berechnung von Potentialkurven f\"ur zweiatomige Molek\"ule mit Hilfe von Spektraltermen, \emph{Z. Phys.} \textbf{76} (1932), 226-235.
+\bibitem{Ku} \'A. Kurusa, Generalized X-ray pictures, \emph{Publ. Math. Debrecen} \textbf{48} (1996), 193-199.
+\bibitem{LL} L.D. Landau and E.M. Lifshitz, \emph{Mechanics}, Pergamon Press, Oxford (1976).
+\bibitem{Me} C. Menotti, M. Kr\"amer, A. Smerzi, L. Pitaevskii and S. Stringari, Propagation of sound in a Bose-Einstein condensate in an optical lattice, \emph{Phys. Rev. A} \textbf{70} (2004), 023609.
+\bibitem{MD} A. Mu\~noz Mateo and V. Delgado, Effective mean-field equations for cigar-shaped and disk-shaped Bose-Einstein condensates, \emph{Phys. Rev. A} \textbf{77} (2008), 013617.
+\bibitem{No} R.P.M.J.W. Notermans, R.J. Rengelink and W. Vassen, Comparison of spectral linewidths for quantum degenerate bosons and fermions, \emph{Phys. Rev. Lett.} \textbf{117} (2016), 213001.
+\bibitem{Ok} M.\"O. Oktel, T.C. Killian, D. Kleppner and L.S. Levitov, Sum rule for the optical spectrum of a trapped gas, \emph{Phys. Rev. A} \textbf{65} (2002), 033617.
+\bibitem{PSt} C.J. Pethick and H.T.C. Stoof, Collisional frequency shifts of absorption lines in an atomic hydrogen gas, \emph{Phys. Rev. A} \textbf{64} (2001), 013618.
+\bibitem{Pe} D.S. Petrov, G.V. Shlyapnikov and J.T.M. Walraven, Phase-fluctuating 3D Bose-Einstein condensates in elongated traps, \emph{Phys. Rev. Lett.} \textbf{87} (2001), 050404.
+\bibitem{PS} L.P. Pitaevskii and S. Stringari, Landau damping in dilute Bose gases, \emph{Phys. Lett. A} \textbf{235} (1997), 398-402.
+\bibitem{Re} A.L.G. Rees, The calculation of potential-energy curves from band-spectroscopic data, \emph{Proc. Phys. Soc.} \textbf{59} (1947), 998-1008.
+\bibitem{Rg} R.J. Rengelink, Y. van der Werf, R.P.M.J.W. Notermans, R. Jannin, K.S.E. Eikema, M.D. Hoogerland and W. Vassen, Precision spectroscopy of helium in a magic wavelength optical dipole trap, \emph{Nature Phys.} \textbf{14} (2018), 1132-1137.
+\bibitem{Ry} R. Rydberg, Graphische Darstellung einiger bandenspektroskopischer Ergebnisse, \emph{Z. Phys.} \textbf{73} (1931), 376-385.
+\bibitem{Se} A. Semakin, J. Ahokas, O. Hanski, V. Dvornichenko, T. Kiilerich, F. Nez, P. Yzombard, V. Nesvizhevsky, E. Widmann, P. Crivelli and S. Vasiliev, Cold source of atomic hydrogen for loading large magnetic traps, \emph{Eur. Phys. J. D} \textbf{79} (2025), 23.
+\bibitem{SK} K. Steinebach, J.C.J. Koelemeij, H.L. Bethlem and K.S.E. Eikema, Spectroscopy of $^4$He at 0.25 ppt uncertainty and improved alpha-helion charge-radius difference determination, \href{https://arxiv.org/pdf/2601.19444}{\mbox{arxiv:2601.19444}}.
+\bibitem{StB} J. Stenger, S. Inouye, A.P. Chikkatur, D.M. Stamper-Kurn, D.E. Pritchard and W. Ketterle, Bragg spectroscopy of a Bose-Einstein condensate, \emph{Phys. Rev. Lett.} \textbf{82} (1999), 4569-4573.
+\bibitem{S0} S. Stringari, Collective excitations of a trapped Bose-condensed gas, \emph{Phys. Rev. Lett.} \textbf{77} (1996), 2360-2363.
+\bibitem{St} S. Stringari, Dynamics of Bose-Einstein condensed gases in highly deformed traps, \emph{Phys. Rev. A} \textbf{58} (1998), 2385-2388.
+\bibitem{SN} W.C. Stwalley and L.H. Nosanow, Possible ``new'' quantum systems, \emph{Phys. Rev. Lett.} \textbf{36} (1976), 910-913.
+\bibitem{WZ} Z. Wen and L. Zhou, Continuous minimizer of eigenvalues for eigenvalue problem with equimeasurable weights, \emph{Bound. Value Probl.} (2018).
+\bibitem{Za} E. Zaremba, Sound propagation in a cylindrical Bose-condensed gas, \emph{Phys. Rev. A} \textbf{57} (1998), 518-521.
+\end{thebibliography}
+\end{document}
