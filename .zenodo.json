@@ -1,0 +1,27 @@
+{
+  "title": "Sound and light in a hydrogen condensate",
+  "description": "<p>The condensate of hydrogen atoms was discovered by looking at its optical spectrum, where the shift of the line is proportional to the density. We ask how much this spectrum knows about sound, for a condensate in a long trap, at zero temperature, in the approximation of Thomas and Fermi. If the trap is harmonic in the transverse directions, then the mean shift gives exactly the mean value of the square of the speed of sound along the axis. Sound goes from one end of the cloud to the other in the time of one full oscillation of a single atom, whose energy is the chemical potential, and the spectrum determines this time. It does not determine the trap. Among the traps with the same spectrum the symmetric ones have the highest first sound, and the sum of the inverse squares of the frequencies measures the asymmetry, but there is no trap with the highest second sound. The spectrum and its first derivative with respect to a force along the axis determine the trap, and so all the sounds, while the spectra for infinitely many different forces may not be enough. When a sound is excited the spectrum changes, and in a long harmonic trap we compute which sounds are heard by each moment of the spectrum. The mean shift hears only one of them. In every known trap we find, for each sound, a measurement which hears only this sound. We also study the hidden part of the spectrum, the kinetic energy near the ends of the cloud, the magnetic trap and the thermal sounds, and we discuss the experiment at MIT.</p><p>This record contains the paper and the Python programs.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Claude 5.6"
+    },
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    }
+  ],
+  "keywords": [
+    "hydrogen",
+    "Bose-Einstein condensate",
+    "speed of sound",
+    "optical spectrum",
+    "cold collision frequency shift",
+    "Thomas-Fermi approximation",
+    "inverse problems",
+    "vibrating strings",
+    "collective oscillations"
+  ]
+}
