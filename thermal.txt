@@ -1,0 +1,11 @@
+frequency of the mode: omega^2 / omega_z^2 = 2.50, and k(k+3)/4 = 2.50
+     t     fluctuations / t   change of the length / t   sum / t    sum / t^2
+  0.1000        0.07389               -0.07462         -0.00072     -0.00721
+  0.0100        0.07489               -0.07496         -0.00007     -0.00747
+  0.0010        0.07499               -0.07500         -0.00001     -0.00750
+  0.0001        0.07500               -0.07500         -0.00000     -0.00750
+the sounds k = 1, 2, 3 together: mean value of W against (2/5) (2 <E> - 3 t), and change of the mean shift
+  t = 0.00500: <W> = 0.57135464, (2/5)(2 <E> - 3 t) = 0.57135464, relative change of the mean shift -1.29e-04 = -5.18 t^2
+  t = 0.00250: <W> = 0.57141106, (2/5)(2 <E> - 3 t) = 0.57141106, relative change of the mean shift -3.06e-05 = -4.90 t^2
+  t = 0.00125: <W> = 0.57142424, (2/5)(2 <E> - 3 t) = 0.57142424, relative change of the mean shift -7.58e-06 = -4.85 t^2
+typical relative stretching of the ends of the cloud, for k_B T / N mu = 2.1e-8: K = 2: 0.0002, K = 10: 0.0302, K = 20: 0.3579, K = 26: 0.9465, K = 27: 1.0900

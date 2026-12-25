@@ -1,0 +1,6 @@
+symmetric    F = 0.002: s0 = +0.0000, change of mu / F +0.000000, exact -0.000000, largest error of s - s0 for 0.05 < t < 0.95: 0.0e+00
+symmetric    F = 0.001: s0 = +0.0000, change of mu / F +0.000000, exact -0.000000, largest error of s - s0 for 0.05 < t < 0.95: 0.0e+00
+tilted       F = 0.002: s0 = +0.2947, change of mu / F -0.147334, exact -0.147333, largest error of s - s0 for 0.05 < t < 0.95: 5.4e-07
+tilted       F = 0.001: s0 = +0.2947, change of mu / F -0.147333, exact -0.147333, largest error of s - s0 for 0.05 < t < 0.95: 1.4e-07
+very tilted  F = 0.002: s0 = +0.3176, change of mu / F -0.158796, exact -0.158795, largest error of s - s0 for 0.05 < t < 0.95: 6.5e-07
+very tilted  F = 0.001: s0 = +0.3176, change of mu / F -0.158795, exact -0.158795, largest error of s - s0 for 0.05 < t < 0.95: 1.6e-07

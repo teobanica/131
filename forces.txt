@@ -1,0 +1,11 @@
+single wells: U' has the sign of z: True
+first sounds of the trap U+ for mu = 1.44: 1.41387 2.23490 3.00075 3.74145
+first sounds of the trap U- for mu = 1.44: 1.41389 2.23528 2.99923 3.74172
+F = +0.00: largest difference between the 2 sorted lists of values of U - F z: 0.0e+00
+F = +1.00: largest difference between the 2 sorted lists of values of U - F z: 4.4e-16
+F = -1.00: largest difference between the 2 sorted lists of values of U - F z: 4.4e-16
+F = +2.00: largest difference between the 2 sorted lists of values of U - F z: 4.4e-16
+F = -2.00: largest difference between the 2 sorted lists of values of U - F z: 4.4e-16
+F = +3.00: largest difference between the 2 sorted lists of values of U - F z: 8.9e-16
+F = +0.50: largest difference between the 2 sorted lists of values of U - F z: 2.8e-02
+F = +0.35: largest difference between the 2 sorted lists of values of U - F z: 5.1e-02

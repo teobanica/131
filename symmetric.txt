@@ -1,0 +1,6 @@
+harmonic trap: sum of omega_z^2 / omega_k^2 = 22/9 = 2.444444, numerically 2.444440
+symmetric    sum of 1 / omega_k^2 = 1.702325, from the frequencies 1.7023, asymmetry 0.000000, formula with the displacements 0.000000
+tilted       sum of 1 / omega_k^2 = 1.779325, from the frequencies 1.7793, asymmetry 0.077000, formula with the displacements 0.076999
+very tilted  sum of 1 / omega_k^2 = 1.908024, from the frequencies 1.9079, asymmetry 0.205699, formula with the displacements 0.205696
+400 random traps with this spectrum, largest omega_k divided by the one of the symmetric trap, k = 1, ..., 5: 1.00000 1.01585 1.02386 1.02844 1.03957
+  for k = 1 the largest one is smaller than 1 by 4.2e-06

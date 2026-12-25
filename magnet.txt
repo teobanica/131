@@ -1,0 +1,4 @@
+lambda = 0.0510: <c^2> m kappa / (g D_mean) = 0.74711, between 0.74675 and 0.75;  time of sound / period of the atom = 1.00218, between 1 and 1.00439
+lambda = 0.3000: <c^2> m kappa / (g D_mean) = 0.73137, between 0.72865 and 0.75;  time of sound / period of the atom = 1.01459, between 1 and 1.03078
+lambda = 0.9000: <c^2> m kappa / (g D_mean) = 0.68360, between 0.67133 and 0.75;  time of sound / period of the atom = 1.06851, between 1 and 1.17260
+with the weight of the atoms: largest x = 0.0511, time of sound longer than the period by at most 0.44 percent, constant at least 0.7467

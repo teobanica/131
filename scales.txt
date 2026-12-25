@@ -1,0 +1,22 @@
+mu / kB = 1.88 uK, mu / hbar omega = 10.1, mu / theta = 0.054
+length 5.5 mm, diameter 14.4 um, atoms 1.14e+09
+gas parameter sqrt(n a^3) = 3.6e-05, healing length 0.36 um
+local speed of sound in the center 12.5 cm/s, axial speed 8.8 cm/s
+time of sound: pi L / c = 98.0 ms, 2 pi / omega_z = 98.0 ms
+periods of the sounds k = 1, ..., 6 in ms: 98.0 62.0 46.2 37.1 31.0 26.7
+Landau damping of a uniform gas for kB T >> mu, Gamma / omega = 3.6e-03, that is 44 periods
+the line of the condensate extends to 0.9 MHz for the laser, that is D_0 = 1.8 MHz for the atom, which absorbs 2 photons
+a12 = -1.4 nm, shift  kappa n: density 9.8 10^15 cm^-3, axial speed in the center 12.6 cm/s, mean value <c^2>^(1/2) 11.6 cm/s
+a12 = -1.4 nm, shift 2 kappa n: density 4.9 10^15 cm^-3, axial speed in the center 8.9 cm/s, mean value <c^2>^(1/2) 8.2 cm/s
+a12 = -2.3 nm, shift  kappa n: density 6.0 10^15 cm^-3, axial speed in the center 9.9 cm/s, mean value <c^2>^(1/2) 9.1 cm/s
+a12 = -2.3 nm, shift 2 kappa n: density 3.0 10^15 cm^-3, axial speed in the center 7.0 cm/s, mean value <c^2>^(1/2) 6.5 cm/s
+density of the thermal atoms at the center 1.5e+14 per cm^3, n_T / n_0 = 0.031, 2 n_T / n_0 = 0.062
+shift 2 kappa n_T of the thermal atoms outside the condensate: 0.055 MHz, that is 0.031 of 1.8 MHz
+n_T at the center of the condensate is smaller than at its boundary by 25 percent, this changes the shift by 0.008 of 1.8 MHz
+a pulse of 0.5 ms resolves 2 kHz, that is 0.0011 of the largest shift 1.8 MHz
+force: weight of an atom over half of the length, divided by mu: 1.7;  a force F with F L = mu / 30 needs a field gradient of 3.4 mG/cm
+occupation k_B T / hbar omega_1 of the first sound: 9.2e+04
+k_B T / (N mu) = 2.1e-08
+loss of atoms during one period of the sound k = 2, for a rate of 1.6 per second: 9.4 percent
+one sweep of 0.94 s contains 9.6 periods of the first sound
+time of sound divided by the period of an atom, for mu proportional to n^gamma: 1.000 (gamma = 1), 1.118 (gamma = 2/3), 1.225 (gamma = 1/2)

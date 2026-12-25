@@ -1,0 +1,6 @@
+symmetric    error of the width 1.3e-15, error of the center up to a translation 4.4e-16
+tilted       error of the width 2.2e-15, error of the center up to a translation 6.7e-16
+very tilted  error of the width 1.8e-15, error of the center up to a translation 6.7e-16
+2 lights, intervals longer by the factor 1.1: quotient of the spectra 1.100000 and 1.100000, constant up to 2.4e-14; the center moves by 0.0062; smallest second derivative of U 4.34
+2 lights, intervals longer by the factor 0.9: quotient of the spectra 0.900000 and 0.900000, constant up to 2.4e-14; the center moves by 0.0057; smallest second derivative of U 6.45
+second derivative in the force, U = z^2 + z^4: left side [0.01843 0.02118 0.00543]  w^2 / 12 + mu'' J / w [0.01843 0.02118 0.00543]

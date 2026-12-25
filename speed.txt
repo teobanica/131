@@ -1,0 +1,15 @@
+mean of c^2 over the atoms, divided by (3/4) (mean shift), for traps U which are not convex, with several wells
+  5 wells: 1.0000000000   lower bounds for the largest shift, j = 0, 1, 2, 5, 20, 58: 0.7529 0.8019 0.8330 0.8814 0.9517 0.9782, exact 0.9871
+  5 wells: 1.0000000000   lower bounds for the largest shift, j = 0, 1, 2, 5, 20, 58: 0.7395 0.8098 0.8483 0.9033 0.9747 0.9918, exact 1.0000
+  3 wells: 1.0000000000   lower bounds for the largest shift, j = 0, 1, 2, 5, 20, 58: 0.7281 0.7871 0.8289 0.9001 0.9765 0.9918, exact 1.0000
+  5 wells: 1.0000000000   lower bounds for the largest shift, j = 0, 1, 2, 5, 20, 58: 0.7341 0.7939 0.8361 0.9077 0.9766 0.9917, exact 1.0000
+center of the cloud, U = |z|^q: c^2 / (g D_mean / m kappa) = (3 q + 1) / (4 q)
+  q = 1    1      1.0000   integral 1.0000
+  q = 3/2  11/12  0.9167   integral 0.9167
+  q = 2    7/8    0.8750   integral 0.8750
+  q = 3    5/6    0.8333   integral 0.8333
+  q = 4    13/16  0.8125   integral 0.8125
+  q = 6    19/24  0.7917   integral 0.7917
+  q = 10   31/40  0.7750   integral 0.7750
+transverse trap rho^p: quotient (mean of n)^2 / mean of n^2 = (p + 1) / (p + 2): p=1 2/3 p=2 3/4 p=4 5/6 p=6 7/8 p=10 11/12
+random convex transverse traps, 263 of them: quotient between 0.6684 and 0.8315, bounds 2/3 and 1

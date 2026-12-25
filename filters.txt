@@ -1,0 +1,6 @@
+symmetric    response of the filters k = 1, ..., 4 to the sounds 1, ..., 4: diagonal [1. 1. 1. 1.], largest other entry 4.6e-15
+             for comparison, the moments M_1, ..., M_4 with uniform light hear the sounds: [[2, 4], [2, 4], [2, 4], [2, 4]]
+tilted       response of the filters k = 1, ..., 4 to the sounds 1, ..., 4: diagonal [1. 1. 1. 1.], largest other entry 9.6e-15
+             for comparison, the moments M_1, ..., M_4 with uniform light hear the sounds: [[1, 2, 3, 4], [1, 2, 3, 4], [1, 2, 3, 4], [1, 2, 3, 4]]
+very tilted  response of the filters k = 1, ..., 4 to the sounds 1, ..., 4: diagonal [1. 1. 1. 1.], largest other entry 8.4e-16
+             for comparison, the moments M_1, ..., M_4 with uniform light hear the sounds: [[1, 2, 3, 4], [1, 2, 3, 4], [1, 2, 3, 4], [1, 2, 3, 4]]

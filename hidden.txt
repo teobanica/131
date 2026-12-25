@@ -1,0 +1,21 @@
+harmonic trap, bounds for the time divided by the true time
+  eps = 0.2   0.7048  1.0231   1 + (2 / 3 pi) eps^(3/2) = 1.0190
+  eps = 0.1   0.7952  1.0074   1 + (2 / 3 pi) eps^(3/2) = 1.0067
+  eps = 0.05  0.8564  1.0025   1 + (2 / 3 pi) eps^(3/2) = 1.0024
+  eps = 0.02  0.9097  1.0006   1 + (2 / 3 pi) eps^(3/2) = 1.0006
+  eps = 0.01  0.9362  1.0002   1 + (2 / 3 pi) eps^(3/2) = 1.0002
+harmonic trap, bounds for the time if the total number of atoms is known too
+  eps = 0.2   eta = 0.9709   0.8466  1.0139
+  eps = 0.1   eta = 0.9866   0.9039  1.0045
+  eps = 0.05  eta = 0.9935   0.9394  1.0015
+  eps = 0.02  eta = 0.9975   0.9670  1.0004
+  eps = 0.01  eta = 0.9987   0.9792  1.0001
+the spectrum of Section 3
+  eps = 0.2   0.7323  1.0143
+  eps = 0.1   0.8128  1.0035
+  eps = 0.05  0.8682  1.0010
+  eps = 0.02  0.9168  1.0002
+  eps = 0.01  0.9412  1.0001
+harmonic trap, atoms with D < eps D_0 and the mean shift computed without them, divided by the true one
+  eps = 0.1   0.0181  1.0163
+  eps = 0.05  0.0046  1.0044

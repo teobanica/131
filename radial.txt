@@ -1,0 +1,9 @@
+mu / hbar omega   T omega_z / 2 pi   simple formula   <c^2> m kappa / g D_mean   omega_k / omega_z for k = 1, 2, 3
+       5              0.84175           0.84054              0.77458                1.00000 1.59652 2.16980    (change of T with more points 8e-14)
+      10              0.88493           0.88354              0.75783                1.00000 1.58607 2.13797    (change of T with more points 3e-13)
+      20              0.91728           0.91623              0.75244                1.00000 1.58268 2.12673    (change of T with more points 2e-13)
+      40              0.94095           0.94024              0.75074                1.00000 1.58161 2.12301    (change of T with more points 4e-13)
+neglecting the kinetic energy: 1, 0.75, and 1, 1.5811, 2.1213;  in the limit of a line of atoms: 1, 1.7321, 2.4495
+mu = 10 hbar omega: time of sound 86.8 ms, while 2 pi / omega_z = 98.0 ms
+mu = 20 hbar omega: time of sound 89.9 ms, while 2 pi / omega_z = 98.0 ms
+mu = 10 hbar omega: the ends of the cloud with mu - U < hbar omega contain 20.5 percent of the time of sound, and 0.032 percent of the atoms, without kinetic energy

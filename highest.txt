@@ -1,0 +1,13 @@
+harmonic trap, omega_k / omega_z: 1.000000 1.581139 2.121320 2.645751 3.162278
+small changes of s with the same spectrum, near the energies t = 0.1, ..., 0.8, with both signs: smallest and largest change of omega_k, divided by the square of the size for s = 0, and by the size for s = t / 2
+  s = 0      k = 1: -4.0e-05 -2.3e-05, k = 2: -2.1e-04 +1.7e-05, k = 3: -6.1e-04 +4.1e-05, k = 4: -1.3e-03 +7.9e-05
+  s = t / 2  k = 1: -6.1e-04 +6.1e-04, k = 2: -1.5e-03 +1.5e-03, k = 3: -3.2e-03 +3.2e-03, k = 4: -5.7e-03 +5.6e-03
+300 random pairs of traps with the same spectrum and s' >= S' >= 0: the first sound is lower for s, except in 0 cases
+harmonic spectrum, k = 1: largest omega_k in the limit, divided by the symmetric one: 1.0000, with a wall for t in no interval
+harmonic spectrum, k = 2: largest omega_k in the limit, divided by the symmetric one: 1.0442, with a wall for t in [0.09, 0.40]
+harmonic spectrum, k = 3: largest omega_k in the limit, divided by the symmetric one: 1.0569, with a wall for t in [0.05, 0.60]
+  traps with one step: best energies 0.0749 and 0.4138, omega_2 divided by the symmetric one 1.04421 (degree 30: 1.04421), omega_1 0.93576, omega_3 1.00195
+spectrum of Section 3, k = 1: largest omega_k in the limit, divided by the symmetric one: 1.0000, with a wall for t in no interval
+spectrum of Section 3, k = 2: largest omega_k in the limit, divided by the symmetric one: 1.0327, with a wall for t in [0.06, 0.33]
+spectrum of Section 3, k = 3: largest omega_k in the limit, divided by the symmetric one: 1.0453, with a wall for t in [0.03, 0.53]
+  traps with one step: best energies 0.0449 and 0.3366, omega_2 divided by the symmetric one 1.03273 (degree 30: 1.03273), omega_1 0.95345, omega_3 1.00425

@@ -1,0 +1,6 @@
+period of one atom, from the width only (Abel integral): 5.10509, harmonic value 6.28319
+exact value 13 pi / 8 = 5.10509, used below
+symmetric    sound time 5.10485   modes omega_k tau / pi: 1.8877 3.1221 4.2319 5.2889 6.3236 7.3481 8.3666 9.3811
+tilted       sound time 5.10485   modes omega_k tau / pi: 1.8361 3.0208 4.1196 5.1885 6.2394 7.2778 8.3071 9.3297
+very tilted  sound time 5.10489   modes omega_k tau / pi: 1.7886 2.8625 3.9045 4.9332 5.9546 6.9722 7.9873 9.0005
+harmonic trap, sqrt(k (k + 3)):                 2.0000 3.1623 4.2426 5.2915 6.3246 7.3485 8.3666 9.3808
